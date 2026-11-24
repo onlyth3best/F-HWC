@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://d0bybb1y33ai3"]
+[gd_scene format=3 uid="uid://d0bybb1y33ai3"]
 
 [ext_resource type="Texture2D" uid="uid://jsl202vtk5ql" path="res://* FILES/Art/eyehover.png" id="1_0hxnh"]
 [ext_resource type="Script" uid="uid://p0ns4g5xk3pk" path="res://* SCRIPTS/startscreen.gd" id="1_sf7qq"]
@@ -6,7 +6,7 @@
 [ext_resource type="Script" uid="uid://cgbmnfslnjcm0" path="res://* SCRIPTS/scroller.gd" id="3_0h43o"]
 [ext_resource type="FontFile" uid="uid://bv2rlfe1s3opa" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437.ttf" id="5_0h43o"]
 
-[node name="startscreen" type="Control"]
+[node name="startscreen" type="Control" unique_id=1909850654]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -15,7 +15,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_sf7qq")
 
-[node name="background" type="ColorRect" parent="."]
+[node name="background" type="ColorRect" parent="." unique_id=1535540980]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -24,12 +24,12 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.0316549, 0.0316549, 0.031654898, 1)
 
-[node name="logo" type="Sprite2D" parent="background"]
+[node name="logo" type="Sprite2D" parent="background" unique_id=1706827633]
 position = Vector2(283, 297)
 scale = Vector2(3.1199975, 3.1199975)
 texture = ExtResource("1_0hxnh")
 
-[node name="title2" type="RichTextLabel" parent="."]
+[node name="title2" type="RichTextLabel" parent="." unique_id=1411373002]
 layout_mode = 0
 offset_left = 510.0
 offset_top = -50.0
@@ -42,11 +42,11 @@ theme_override_fonts/normal_font = ExtResource("2_sf7qq")
 theme_override_font_sizes/normal_font_size = 37
 bbcode_enabled = true
 text = "FRAGILE:
-handle with scare!"
+handle with (s)care!"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="title" type="RichTextLabel" parent="."]
+[node name="title" type="RichTextLabel" parent="." unique_id=558474054]
 layout_mode = 0
 offset_left = 506.0
 offset_top = -53.0
@@ -58,17 +58,17 @@ theme_override_fonts/normal_font = ExtResource("2_sf7qq")
 theme_override_font_sizes/normal_font_size = 37
 bbcode_enabled = true
 text = "FRAGILE:
-handle with scare!"
+handle with (s)care!"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="Scroller" type="Control" parent="."]
+[node name="Scroller" type="Control" parent="." unique_id=1700984908]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("3_0h43o")
 
-[node name="Label1" type="Label" parent="Scroller"]
+[node name="Label1" type="Label" parent="Scroller" unique_id=402639223]
 custom_minimum_size = Vector2(1152, 0)
 layout_mode = 0
 offset_left = -168.0
@@ -80,7 +80,7 @@ theme_override_fonts/font = ExtResource("5_0h43o")
 theme_override_font_sizes/font_size = 17
 text = "                                                made with <3 by onlyth3best"
 
-[node name="Label2" type="Label" parent="Scroller"]
+[node name="Label2" type="Label" parent="Scroller" unique_id=1869039779]
 custom_minimum_size = Vector2(1152, 0)
 layout_mode = 0
 offset_left = -157.0
@@ -92,16 +92,12 @@ theme_override_fonts/font = ExtResource("5_0h43o")
 theme_override_font_sizes/font_size = 17
 text = "speedrun in a few bare-slept nights with an unfortunate lack of caffeine"
 
-[node name="splashscreen_TO-DO_createAscene" type="ColorRect" parent="."]
+[node name="splashscreen_TO-DO_createAscene" type="ColorRect" parent="." unique_id=1052829222]
 visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 964.0
-offset_top = 549.0
-offset_right = 964.0
-offset_bottom = 549.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.42029446, 0.44508415, 0.26806515, 1)

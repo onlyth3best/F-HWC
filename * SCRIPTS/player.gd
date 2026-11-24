@@ -15,7 +15,7 @@ var rotation_x := 0
 var rotation_y := 0
 
 func _process(_delta):
-	#testing	
+	#testing
 	if Input.is_action_just_pressed("activate"):
 		activate()
 
@@ -67,6 +67,15 @@ func _unhandled_input(event: InputEvent) -> void:
 		if actionables.size() > 0:
 			actionables[0].action()
 			return
+			
+	##
+	# escape
+	if event.is_action_pressed("ui_cancel"):
+		if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+		else:
+			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
 
 
 

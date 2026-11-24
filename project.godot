@@ -31,7 +31,7 @@ runtime/balloon_path="res://* DIALOGUE/balloon.tscn"
 
 window/size/window_width_override=2304
 window/size/window_height_override=1296
-window/stretch/mode="canvas_items"
+window/stretch/mode="viewport"
 
 [editor_plugins]
 
