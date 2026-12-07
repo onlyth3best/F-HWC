@@ -69,12 +69,14 @@ sky_mode = 1
 transform = Transform3D(-0.87009776, 0, -0.49287927, 0, 1, 0, 0.49287927, 0, -0.87009776, -4.670453, 1.2669444, -2.0751076)
 
 [node name="home" parent="Node3D" unique_id=1731318775 instance=ExtResource("3_sqipc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020184994, -0.00020480156, 0.014800429)
 
 [node name="tutorial" parent="Node3D" unique_id=963639456 instance=ExtResource("4_n84p2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 20)
 
 [node name="boba_mariposa" parent="Node3D" unique_id=959479342 instance=ExtResource("5_n84p2")]
 transform = Transform3D(0.13680807, 0, 0.37587705, 0, 0.39999998, 0, -0.37587705, 0, 0.13680807, -5.8, 1.4173172, 1.15)
+metadata/_edit_group_ = true
 
 [node name="Actionable" parent="Node3D/boba_mariposa" unique_id=1789794664 instance=ExtResource("6_cf7q6")]
 dialogue_resource = ExtResource("7_cf7q6")

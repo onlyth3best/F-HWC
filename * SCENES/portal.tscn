@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://blin8o7cwcrut"]
 
 [ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="1_2ebms"]
+[ext_resource type="FontFile" uid="uid://w8v71bd8gbeb" path="res://* FILES/Misc/pixelated-times-new-roman.otf/pixelated-times-new-roman.otf" id="2_ej3mm"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ej3mm"]
 size = Vector3(2.5, 1.5, 0.1)
@@ -37,23 +38,136 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 11
 
-[node name="Label" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer" unique_id=767876082]
+[node name="title" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer" unique_id=767876082]
 texture_filter = 1
-custom_minimum_size = Vector2(0, 100)
+custom_minimum_size = Vector2(0, 125)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_2ebms")
 theme_override_font_sizes/font_size = 48
-text = "~ upravian warehouse ~"
+text = "~ warehouse ~"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Label2" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer" unique_id=897106516]
+[node name="divider" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer" unique_id=612294552]
 texture_filter = 1
-custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("1_2ebms")
 theme_override_font_sizes/font_size = 48
+text = "–––––––––––––––––––––––––––"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="packages_delivered" type="HBoxContainer" parent="SubViewport/CanvasLayer/VBoxContainer" unique_id=1861052927]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_constants/separation = 7
+alignment = 1
+
+[node name="text" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer/packages_delivered" unique_id=1945314780]
+texture_filter = 1
+custom_minimum_size = Vector2(750, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1_2ebms")
+theme_override_font_sizes/font_size = 48
+text = "packages delivered:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="num" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer/packages_delivered" unique_id=1167920377]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_ej3mm")
+theme_override_font_sizes/font_size = 100
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="until_next" type="HBoxContainer" parent="SubViewport/CanvasLayer/VBoxContainer" unique_id=2072116746]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_constants/separation = 7
+alignment = 1
+
+[node name="text" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer/until_next" unique_id=784663778]
+texture_filter = 1
+custom_minimum_size = Vector2(750, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1_2ebms")
+theme_override_font_sizes/font_size = 48
+text = "remaining for next lvl:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="num" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer/until_next" unique_id=59886878]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_ej3mm")
+theme_override_font_sizes/font_size = 100
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="monsters_caught" type="HBoxContainer" parent="SubViewport/CanvasLayer/VBoxContainer" unique_id=1641862724]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_constants/separation = 7
+alignment = 1
+
+[node name="text" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer/monsters_caught" unique_id=1335478562]
+texture_filter = 1
+custom_minimum_size = Vector2(750, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1_2ebms")
+theme_override_font_sizes/font_size = 48
+text = "???"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="num" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer/monsters_caught" unique_id=1455316353]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_ej3mm")
+theme_override_font_sizes/font_size = 100
+text = "???"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="???" type="HBoxContainer" parent="SubViewport/CanvasLayer/VBoxContainer" unique_id=938323510]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_constants/separation = 7
+alignment = 1
+
+[node name="text" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer/???" unique_id=1057630070]
+texture_filter = 1
+custom_minimum_size = Vector2(750, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("1_2ebms")
+theme_override_font_sizes/font_size = 48
+text = "???"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="num" type="Label" parent="SubViewport/CanvasLayer/VBoxContainer/???" unique_id=1467606629]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_ej3mm")
+theme_override_font_sizes/font_size = 100
+text = "???"
 horizontal_alignment = 1
 vertical_alignment = 1
 
