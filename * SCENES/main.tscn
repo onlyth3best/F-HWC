@@ -96,7 +96,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 mouse_filter = 2
 
-[node name="s" type="Label" parent="Node2D" unique_id=1391282229]
+[node name="crosshair" type="Label" parent="Node2D" unique_id=1391282229]
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0

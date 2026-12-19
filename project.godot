@@ -22,6 +22,7 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 
 InventoryHandler="*res://* SCRIPTS/inventory_handler.gd"
 DialogueManager="*uid://c3rodes2l3gxb"
+State="*uid://uujijm6y2dvc"
 
 [dialogue_manager]
 
