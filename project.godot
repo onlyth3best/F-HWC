@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="EUROPA"
-run/main_scene="uid://dvp74j07wkbhk"
+run/main_scene="uid://d0bybb1y33ai3"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [autoload]
@@ -32,6 +32,7 @@ runtime/balloon_path="res://* DIALOGUE/balloon.tscn"
 window/size/window_width_override=2304
 window/size/window_height_override=1296
 window/stretch/mode="viewport"
+window/main_scene="uid://dvp74j07wkbhk"
 
 [editor_plugins]
 
