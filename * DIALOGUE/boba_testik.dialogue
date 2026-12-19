@@ -1,12 +1,16 @@
 
 ~ start
-???: [[Hi|Hello|Howdy]], nice to see you've finally woken up!
-[color=pink]Nathan: Here are some choices.
-- First one
-	[color=pink]Nathan: You picked the first one.
-- Second one
-	[color=pink]Nathan: You picked the second one.
-- Start again => start
-- End the conversation => END
-[color=pink]Nathan: For more information see the online documentation.
-=> END
+???: [[Hi there|Hello|Howdy]], human, nice to see you've finally woken up!
+???: …you were out for quite some time.
+???: Very impressive, I must say, sleeping for that long.
+- Who are you?
+	[color=pink]Dr Mariposa: Oho, I suppose introductions are in order.
+	[color=pink]Dr Mariposa: I'm Dr Mariposa, dear one! I've been the one in charge of here ever since…
+	[color=pink]Dr Mariposa: Well, you don't need to know right now.
+[color=pink]Dr Mariposa: The most important thing is, you know how to do your job, human.
+
+
+#- Start again => start
+#- End the conversation => END
+#[color=pink]Nathan: For more information see the online documentation.
+#=> END
