@@ -12,18 +12,27 @@
 - Yep, I know!
 - I… didn't read the job description [i]that[/i] thoroughly.
 	=> explanation
-[color=pink]Dr Mariposa: Great! For now, I'd like a package with
+[color=pink]Dr Mariposa: Great! For now, I'd like a package that's centered on the lowest shelf.
+#- - - - - - - - - - - - -
 
+if State.box-status == "has":
+	[color=pink]Dr Mariposa: I see you have the box on you! I'll take that now…
+	set State.box_status = "gave"
+	
+# - - - - - - - - - - - - -
 
 ~ explanation
 [color=pink]Dr Mariposa: Oh, well, nobody's perfect. Let's see…
 [color=pink]Dr Mariposa: Here's what you do: when you're ready, press the big red button to open the gate to the warehouse.
 [color=pink]Dr Mariposa: Then, you find the post required and pick it up [E/Right Click]! Got it?
 - Right!
-- Could I hear that again? => start
+- Could I hear that again? => explanation
 
-
+=> END
 #- Start again => start
 #- End the conversation => END
 #[color=pink]Nathan: For more information see the online documentation.
 #=> END
+
+~ take_box
+You: [i]This must be where she wanted me to look…[/i]
