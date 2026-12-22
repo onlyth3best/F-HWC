@@ -8,6 +8,19 @@
 	[color=pink]Dr Mariposa: I'm Dr Mariposa, dear one! I've been the one in charge of here ever since…
 	[color=pink]Dr Mariposa: Well, you don't need to know right now.
 [color=pink]Dr Mariposa: The most important thing is, you know how to do your job, human.
+[color=pink]Dr Mariposa: …Righht?
+- Yep, I know!
+- I… didn't read the job description [i]that[/i] thoroughly.
+	=> explanation
+[color=pink]Dr Mariposa: Great! For now, I'd like a package with
+
+
+~ explanation
+[color=pink]Dr Mariposa: Oh, well, nobody's perfect. Let's see…
+[color=pink]Dr Mariposa: Here's what you do: when you're ready, press the big red button to open the gate to the warehouse.
+[color=pink]Dr Mariposa: Then, you find the post required and pick it up [E/Right Click]! Got it?
+- Right!
+- Could I hear that again? => start
 
 
 #- Start again => start
