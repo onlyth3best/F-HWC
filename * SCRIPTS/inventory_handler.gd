@@ -26,9 +26,14 @@ func _add_item(item_name: String):
 func _remove_item(slotnum):
 	if slotnum in occupiedslots:
 		occupiedslots.erase(slotnum)
-		slotnum.text = "[empty]"
-		
-		freeslots.appent(slotnum)
+		slotnum.text = "[empty]"		
+		freeslots.append(slotnum)
+
+func _remove_item_by_name(item_name: String) -> void:
+	for slot in occupiedslots:
+		if slot.text == item_name:
+			_remove_item(slot)
+			return
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:

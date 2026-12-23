@@ -1,38 +1,43 @@
-
+=> start
 ~ start
-???: [[Hi there|Hello|Howdy]], human, nice to see you've finally woken up!
-???: …you were out for quite some time.
-???: Very impressive, I must say, sleeping for that long.
-- Who are you?
-	[color=pink]Dr Mariposa: Oho, I suppose introductions are in order.
-	[color=pink]Dr Mariposa: I'm Dr Mariposa, dear one! I've been the one in charge of here ever since…
-	[color=pink]Dr Mariposa: Well, you don't need to know right now.
-[color=pink]Dr Mariposa: The most important thing is, you know how to do your job, human.
-[color=pink]Dr Mariposa: …Righht?
-- Yep, I know!
-- I… didn't read the job description [i]that[/i] thoroughly.
-	=> explanation
-[color=pink]Dr Mariposa: Great! For now, I'd like a package that's centered on the lowest shelf.
-#- - - - - - - - - - - - -
+if State.boxstatus != "has" and State.boxstatus != "gave":
+	???: [[Hi there|Hello|Howdy]], human, nice to see you've finally woken up!
+	???: …you were out for quite some time.
+	???: Very impressive, I must say, sleeping for that long.
+	- Who are you?
+		[color=pink]Dr Mariposa[/color]: Oho, I suppose introductions are in order.
+		[color=pink]Dr Mariposa[/color]: I'm Dr Mariposa, dear one! I've been the one in charge of here ever since…
+		[color=pink]Dr Mariposa[/color]: Well, you don't need to know right now.
+	[color=pink]Dr Mariposa[/color]: The most important thing is, you know how to do your job, human.
+	[color=pink]Dr Mariposa[/color]: …Righht?
+	- Yep, I know!
+	- I… didn't read the job description [i]that[/i] thoroughly.
+		=> explanation
+	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf.
+	=> END
 
-if State.box-status == "has":
-	[color=pink]Dr Mariposa: I see you have the box on you! I'll take that now…
-	set State.box_status = "gave"
-	
-# - - - - - - - - - - - - -
+elif State.boxstatus == "has":
+	[color=pink]Dr Mariposa[/color]: I see you have the box on you! I'll take that now…
+	set State.boxstatus = "gave"
+	do InventoryHandler._remove_item_by_name("A Mysterious Box")
+	=> END
 
+elif State.boxstatus == "gave":
+	[color=pink]Dr Mariposa[/color]: Thanks for the box.
+	=> END
+
+# - - - - - - - - - #
+# inbetweens
 ~ explanation
-[color=pink]Dr Mariposa: Oh, well, nobody's perfect. Let's see…
-[color=pink]Dr Mariposa: Here's what you do: when you're ready, press the big red button to open the gate to the warehouse.
-[color=pink]Dr Mariposa: Then, you find the post required and pick it up [E/Right Click]! Got it?
+[color=pink]Dr Mariposa[/color]: Oh, well, nobody's perfect. Let's see…
+[color=pink]Dr Mariposa[/color]: Here's what you do: when you're ready, press the big red button to open the gate to the warehouse.
+[color=pink]Dr Mariposa[/color]: Then, you find the post required and pick it up [E/Right Click]! Got it?
 - Right!
+	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf.
+	=> END
 - Could I hear that again? => explanation
-
-=> END
-#- Start again => start
-#- End the conversation => END
-#[color=pink]Nathan: For more information see the online documentation.
-#=> END
 
 ~ take_box
 You: [i]This must be where she wanted me to look…[/i]
+set State.boxstatus = "has"
+=> END

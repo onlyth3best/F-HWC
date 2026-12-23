@@ -1,3 +1,3 @@
 extends Node
 
-var box_status : String = ""
+var boxstatus : String = ""

@@ -13,6 +13,7 @@ extends Node3D
 @onready var mystery_num = $"SubViewport/CanvasLayer/VBoxContainer/???/num"
 # stuff = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = idk
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -21,6 +22,7 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	pass
 	
+# - - - - - - - - - - - - - - - - - #
 func BoxIsCollectedSoPortalDoesTheThing():
 	packages_text = "packages delivered:"
 	packages_num = 1
