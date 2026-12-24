@@ -26,11 +26,12 @@ viewport_path = NodePath("SubViewport")
 script = ExtResource("1_13xo1")
 
 [node name="SubViewport" type="SubViewport" parent="." unique_id=1863350268]
+disable_3d = true
 handle_input_locally = false
 use_taa = true
+scaling_3d_mode = 5
 size = Vector2i(1152, 648)
 size_2d_override_stretch = true
-render_target_update_mode = 4
 
 [node name="CanvasLayer" type="CanvasLayer" parent="SubViewport" unique_id=1023823331]
 

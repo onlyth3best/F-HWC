@@ -13,17 +13,19 @@ if State.boxstatus != "has" and State.boxstatus != "gave":
 	- Yep, I know!
 	- I… didn't read the job description [i]that[/i] thoroughly.
 		=> explanation
-	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf.
+	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf somewhere… it has the batteries I need to fix the screen behind you!
 	=> END
 
 elif State.boxstatus == "has":
 	[color=pink]Dr Mariposa[/color]: I see you have the box on you! I'll take that now…
+	[color=pink]Dr Marioposa[/color]: Just give me a moment, human, I'll set the portal screen up…
 	set State.boxstatus = "gave"
 	do InventoryHandler._remove_item_by_name("A Mysterious Box")
+	do State.portal.BoxIsCollectedSoPortalDoesTheThing()
 	=> END
 
 elif State.boxstatus == "gave":
-	[color=pink]Dr Mariposa[/color]: Thanks for the box.
+	[color=pink]Dr Mariposa[/color]: Thanks for the box! It should work now…
 	=> END
 
 # - - - - - - - - - #

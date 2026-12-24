@@ -16,7 +16,7 @@ extends Node3D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	State.portal = self
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
@@ -25,4 +25,8 @@ func _process(_delta: float) -> void:
 # - - - - - - - - - - - - - - - - - #
 func BoxIsCollectedSoPortalDoesTheThing():
 	packages_text = "packages delivered:"
-	packages_num = 1
+	packages_num = str(1)
+	until_next_text = "# left until level-up:"
+	until_next_num = str(10)
+	monsters_caught_text = "monsters caught:"
+	monsters_caught_num = str(0)
