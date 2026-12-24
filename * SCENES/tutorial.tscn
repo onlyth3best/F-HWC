@@ -223,6 +223,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39999914, 0, -0.39999962)
 mesh = SubResource("BoxMesh_x73o3")
 
 [node name="floor2" type="StaticBody3D" parent="." unique_id=1995820350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3636197, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="floor2" unique_id=1891581775]
 shape = SubResource("BoxShape3D_cjmda")
