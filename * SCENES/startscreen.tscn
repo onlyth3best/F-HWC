@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://biubcguw3jqrd" path="res://* FILES/Art/logo.png" id="2_0h43o"]
 [ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="2_sf7qq"]
 [ext_resource type="Script" uid="uid://cgbmnfslnjcm0" path="res://* SCRIPTS/scroller.gd" id="3_0h43o"]
+[ext_resource type="Texture2D" uid="uid://cl6v8lboni81l" path="res://* FILES/Art/logo-normal.png" id="3_sl6rc"]
 [ext_resource type="FontFile" uid="uid://bv2rlfe1s3opa" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437.ttf" id="5_0h43o"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sl6rc"]
@@ -27,6 +28,7 @@ tracks/0/keys = {
 [sub_resource type="Animation" id="Animation_bcj2h"]
 resource_name = "glitch"
 length = 7.0
+loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -34,10 +36,10 @@ tracks/0/path = NodePath(".:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.05852837),
-"transitions": PackedFloat32Array(1, 1),
+"times": PackedFloat32Array(0.1792252, 2.2333333, 2.3, 2.4, 2.8, 5.133333, 5.5666666),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": [SubResource("CompressedTexture2D_sl6rc"), ExtResource("2_0h43o")]
+"values": [SubResource("CompressedTexture2D_sl6rc"), ExtResource("2_0h43o"), ExtResource("3_sl6rc"), ExtResource("2_0h43o"), ExtResource("3_sl6rc"), ExtResource("2_0h43o"), ExtResource("3_sl6rc")]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_gdyt4"]
@@ -64,15 +66,21 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.0316549, 0.0316549, 0.031654898, 1)
 
-[node name="Sprite2D" type="Sprite2D" parent="background" unique_id=241300016]
-position = Vector2(329, 283)
-scale = Vector2(2.86, 2.86)
+[node name="logo" type="Sprite2D" parent="background" unique_id=241300016]
+position = Vector2(309, 266.99997)
+rotation = -0.09773844
+scale = Vector2(2.38, 2.38)
 texture = SubResource("CompressedTexture2D_sl6rc")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="background/Sprite2D" unique_id=454505416]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="background/logo" unique_id=454505416]
 libraries/ = SubResource("AnimationLibrary_gdyt4")
 
-[node name="title2" type="RichTextLabel" parent="." unique_id=1411373002]
+[node name="Control" type="Control" parent="." unique_id=685202125]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="title2" type="RichTextLabel" parent="Control" unique_id=1411373002]
 layout_mode = 0
 offset_left = 510.0
 offset_top = -50.0
@@ -84,12 +92,12 @@ theme_override_constants/outline_size = 3
 theme_override_fonts/normal_font = ExtResource("2_sf7qq")
 theme_override_font_sizes/normal_font_size = 37
 bbcode_enabled = true
-text = "FRAGILE:
-handle with (s)care!"
+text = "Hello there. HUMAN.
+Press ENTER to start…"
 horizontal_alignment = 2
 vertical_alignment = 1
 
-[node name="title" type="RichTextLabel" parent="." unique_id=558474054]
+[node name="title" type="RichTextLabel" parent="Control" unique_id=558474054]
 layout_mode = 0
 offset_left = 506.0
 offset_top = -53.0
@@ -100,8 +108,8 @@ theme_override_constants/outline_size = 3
 theme_override_fonts/normal_font = ExtResource("2_sf7qq")
 theme_override_font_sizes/normal_font_size = 37
 bbcode_enabled = true
-text = "FRAGILE:
-handle with (s)care!"
+text = "Hello there. HUMAN.
+Press ENTER to start…"
 horizontal_alignment = 2
 vertical_alignment = 1
 
@@ -133,7 +141,7 @@ offset_bottom = 648.0
 theme_override_colors/font_color = Color(0.9650032, 0.8602658, 0.8603244, 1)
 theme_override_fonts/font = ExtResource("5_0h43o")
 theme_override_font_sizes/font_size = 17
-text = "speedrun in a few bare-slept nights with an unfortunate lack of caffeine"
+text = "rapidly prototyped with an unfortunate lack of caffeine"
 
 [node name="splashscreen_TO-DO_createAscene" type="ColorRect" parent="." unique_id=1052829222]
 visible = false

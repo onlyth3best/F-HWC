@@ -5,7 +5,7 @@ if State.boxstatus != "has" and State.boxstatus != "gave":
 	???: …you were out for quite some time.
 	???: Very impressive, I must say, sleeping for that long.
 	- Who are you?
-		[color=pink]Dr Mariposa[/color]: Oho, I suppose introductions are in order.
+		???: Oho, I suppose introductions are in order.
 		[color=pink]Dr Mariposa[/color]: I'm Dr Mariposa, dear one! I've been the one in charge of here ever since…
 		[color=pink]Dr Mariposa[/color]: Well, you don't need to know right now.
 	[color=pink]Dr Mariposa[/color]: The most important thing is, you know how to do your job, human.
