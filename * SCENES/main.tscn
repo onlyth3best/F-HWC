@@ -34,10 +34,7 @@ sky = SubResource("Sky_i8w0n")
 sky_rotation = Vector3(0, 5.4681168, 0)
 ambient_light_sky_contribution = 0.7
 tonemap_mode = 3
-ssao_enabled = true
 ssao_radius = 0.5
-ssil_enabled = true
-adjustment_enabled = true
 adjustment_color_correction = SubResource("GradientTexture1D_i8w0n")
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_tyfq0"]

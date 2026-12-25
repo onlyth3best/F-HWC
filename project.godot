@@ -54,6 +54,7 @@ folder_colors={
 "res://* FILES/Sound/": "yellow",
 "res://* SCENES/": "orange",
 "res://* SCENES/CHARACTERS/": "yellow",
+"res://* SCENES/Furniture/": "yellow",
 "res://* SCRIPTS/": "orange"
 }
 
