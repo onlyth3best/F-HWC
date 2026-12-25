@@ -37,8 +37,8 @@ func hide_prompt():
 	#@onready var icon = preload("res://* FILES/Art/eyehover.png")
 	#@export var is_stackable: bool = false
 # - - - - - - - - - - - - - - - - - # - - - - - - - - - - - - - - - - - #
-@export var dialogue_resource: DialogueResource
-@export var start_title: String = "start"
+#@export var dialogue_resource: DialogueResource
+#@export var start_title: String = "start"
 
 """
 func action() -> void:

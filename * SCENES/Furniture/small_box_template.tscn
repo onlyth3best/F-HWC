@@ -1,0 +1,71 @@
+[gd_scene format=4 uid="uid://da0mfj16ebxoh"]
+
+[ext_resource type="Script" uid="uid://rfm4lyliq2wd" path="res://* SCRIPTS/box_template.gd" id="1_00q04"]
+[ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="2_7jh2a"]
+[ext_resource type="Texture2D" uid="uid://bso0f5ggsj4x1" path="res://* FILES/Models/cardboard_boxes/textures/Cardboard_baseColor.png" id="3_ag45j"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_gu4gp"]
+radius = 0.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g3726"]
+resource_name = "Cardboard"
+cull_mode = 2
+albedo_texture = ExtResource("3_ag45j")
+roughness = 0.80404085
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_k2oxm"]
+_surfaces = [{
+"aabb": AABB(-0.39999998, -0.39999998, 2.9802322e-08, 0.79999995, 0.79999995, 0.79999995),
+"format": 34896613377,
+"index_count": 60,
+"index_data": PackedByteArray("AAABAAIAAAACAAMAAQAEAAIAAAAFAAEAAQAFAAQAAAAGAAUAAwAGAAAABQAHAAQAAgAIAAMAAwAIAAYAAgAEAAgACAAJAAYABgAKAAUABQAKAAcABgAJAAoABAAHAAsABAALAAgACgALAAcACAALAAkACgAJAAsA"),
+"name": "Cardboard",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 12,
+"vertex_data": PackedByteArray("AAD/////AAD///////8AAP//AAD//wAAAAAAAP//AAD//wAAZeYAAP////9l5gAAAAD//2XmAAD//wAAAAAAAAAAAABl5gAAAAD//wAAAAD/////AAAAAAAAAAAAAAAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_sjdua"]
+resource_name = "Sketchfab_Scene_Cube_004_Cardboard_0"
+_surfaces = [{
+"aabb": AABB(-0.39999998, -0.39999998, 2.9802322e-08, 0.79999995, 0.79999995, 0.79999995),
+"attribute_data": PackedByteArray("vIb/v////7///8xMvIbMTP///////3n0vIZ59LyG//+8hsyM///MjP7//7/e8/+/3vPMTP//zEz/////vIb//7yGzIz//8yMF8oYTPe9GEz3vUu/F8pLv7yG//+8hnn0//959P///////8yMvIbMjP//efT//8yMvIbMjLyGefTe8///vIb//7yGzIze88yM"),
+"format": 34896613399,
+"index_count": 60,
+"index_data": PackedByteArray("AAABAAIAAAACAAMABAAFAAYABAAGAAcABQAIAAYABQAJAAgACgALAAwACgAMAA0ADgAPABAADgAQABEAEgATABQAEgAUABUAFgAXABgAFgAYABkAFwAaABgAFwAbABoAHAAdAB4AHAAeAB8AIAAhACIAIAAiACMA"),
+"material": SubResource("StandardMaterial3D_g3726"),
+"name": "Cardboard",
+"primitive": 3,
+"uv_scale": Vector4(1.9000001, 2, 0, 0),
+"vertex_count": 36,
+"vertex_data": PackedByteArray("AAD//////n/////////+f///AAD///5/AAAAAP///n///wAA////P///AABl5v8/AAAAAGXm/z8AAAAA////PwAAAAAAAP8///8AAAAA/z8AAAAA////vwAAAABl5v+/AAD//2Xm/78AAP//////v/////8AAP//AAD//wAA//8AAAAAAAD/////AAAAAP//////////AAD/////ZeYAAP//AABl5gAA//8AAP//AAAAAP//////vwAA//9l5v+//////2Xm/7//////////v/////8AAP+/AAD//wAA/7//////ZeaqKv////8AAKoq//8AAAAAqir//wAAZeaqKgAAAABl5v+/AAAAAAAA/78AAP//AAD/vwAA//9l5v+//3////9/////f////3///wAA/38AAP9/AAD/fwAA/38AAP9/AAD/f/9/////f////3////9///////9/////f////3////9//7//f/+//3//v/9//7//f////3////9/////f////3////9/////f6oqqiqqKqoqqiqqKqoqqir/f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_k2oxm")
+
+[node name="SmallBoxTemplate" type="Area3D" unique_id=1654479494]
+script = ExtResource("1_00q04")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1932675473]
+shape = SubResource("SphereShape3D_gu4gp")
+
+[node name="InteractText" type="Label3D" parent="." unique_id=2053937031]
+transform = Transform3D(0.99999976, 0, -1.4901161e-08, 0, 1, 0, 1.4901161e-08, 0, 0.99999976, -0.07764578, 0.5896349, 0.2897768)
+billboard = 1
+text = "Press E to interact"
+font = ExtResource("2_7jh2a")
+font_size = 21
+outline_size = 5
+
+[node name="Cube_004_Cardboard_0" type="MeshInstance3D" parent="." unique_id=298142215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.40279117)
+mesh = SubResource("ArrayMesh_sjdua")
+skeleton = NodePath("")
+
+[node name="glowy_thing" type="OmniLight3D" parent="." unique_id=40454519]
+transform = Transform3D(1, 0, 1.4901163e-08, 0, 1, 0, -1.4901163e-08, 0, 1, 0, 0.28043008, 0)
+light_color = Color(0.98199147, 0.95158595, 0.71215767, 1)
+light_energy = 0.5
+omni_range = 1.0

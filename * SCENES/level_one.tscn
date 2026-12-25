@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://b0da5opdr5cc"]
 
+[ext_resource type="PackedScene" uid="uid://da0mfj16ebxoh" path="res://* SCENES/Furniture/small_box_template.tscn" id="1_1tah1"]
 [ext_resource type="PackedScene" uid="uid://b28a64i76pi32" path="res://* SCENES/travelthing.tscn" id="1_ptndo"]
 [ext_resource type="PackedScene" uid="uid://dj1kv2xxrc3q7" path="res://* SCENES/Furniture/table.tscn" id="1_xjcv6"]
+[ext_resource type="PackedScene" uid="uid://bo601sc1lctw1" path="res://* SCENES/Furniture/chair.tscn" id="3_bcrcy"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_k1gdq"]
 size = Vector3(20, 0.1, 20)
@@ -198,6 +200,9 @@ shape = SubResource("BoxShape3D_ptndo")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="interior/desk2" unique_id=1795439428]
 mesh = SubResource("BoxMesh_1tah1")
+
+[node name="SmallBoxTemplate" parent="interior/desk2" unique_id=1654479494 instance=ExtResource("1_1tah1")]
+transform = Transform3D(-4.3711395e-08, 6.3527476e-22, -0.9999999, 0.9999999, -4.3711392e-08, -4.3711395e-08, -4.3711395e-08, -1.0000001, 1.9106857e-15, -8.507795, -9.047611, 0.21114683)
 
 [node name="desk3" type="StaticBody3D" parent="interior" unique_id=177022830]
 transform = Transform3D(-4.3711385e-08, 0.99999994, -4.3711385e-08, 0, -4.3711385e-08, -0.9999999, -0.99999994, -4.3711385e-08, 1.9106853e-15, 2.456358, 1.1, 0.2344985)
@@ -409,6 +414,12 @@ shape = SubResource("BoxShape3D_bcrcy")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="interior/wall15" unique_id=1516819126]
 mesh = SubResource("BoxMesh_ey4ok")
+
+[node name="chair" parent="interior" unique_id=1091878924 instance=ExtResource("3_bcrcy")]
+transform = Transform3D(0.68799835, 0, 0.7257119, 0, 1, 7.1054274e-15, -0.7257119, -4.2351647e-22, 0.68799835, -6.378426, -0.3057456, 8.526133)
+
+[node name="chair2" parent="interior" unique_id=1894160815 instance=ExtResource("3_bcrcy")]
+transform = Transform3D(0.8914368, 4.0602075e-22, -0.4531444, 0, 1, 7.1054274e-15, 0.4531444, -1.2047135e-22, 0.8914368, -7.9042106, -0.3057456, 4.706138)
 
 [node name="travelthing" parent="." unique_id=268673421 instance=ExtResource("1_ptndo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.1, 1.65, -6.251)
