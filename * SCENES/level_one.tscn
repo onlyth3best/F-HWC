@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://b0da5opdr5cc"]
 
+[ext_resource type="PackedScene" uid="uid://b28a64i76pi32" path="res://* SCENES/travelthing.tscn" id="1_ptndo"]
+
 [sub_resource type="BoxMesh" id="BoxMesh_k1gdq"]
 size = Vector3(20, 0.1, 20)
 
@@ -44,6 +46,30 @@ size = Vector3(4.5, 2.5, 0.2)
 
 [sub_resource type="BoxMesh" id="BoxMesh_ey4ok"]
 size = Vector3(4.5, 2.5, 0.2)
+
+[sub_resource type="Gradient" id="Gradient_x85m2"]
+offsets = PackedFloat32Array(0.13986014, 1)
+colors = PackedColorArray(0.053711012, 0.02162316, 0.17173028, 1, 1, 0.96862745, 0.92156863, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_i8w0n"]
+gradient = SubResource("Gradient_x85m2")
+
+[sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_ptndo"]
+rayleigh_coefficient = 1.17
+rayleigh_color = Color(0.6751361, 0.34588733, 0.43815264, 1)
+mie_color = Color(0.7948871, 0.4054929, 0.25687292, 1)
+
+[sub_resource type="Sky" id="Sky_xjcv6"]
+sky_material = SubResource("PhysicalSkyMaterial_ptndo")
+
+[sub_resource type="Environment" id="Environment_vthf0"]
+background_mode = 2
+sky = SubResource("Sky_xjcv6")
+sky_rotation = Vector3(0, 5.4681168, 0)
+ambient_light_sky_contribution = 0.7
+tonemap_mode = 3
+ssao_radius = 0.5
+adjustment_color_correction = SubResource("GradientTexture1D_i8w0n")
 
 [node name="level one" type="Node3D" unique_id=163076815]
 
@@ -170,6 +196,15 @@ shape = SubResource("BoxShape3D_ptndo")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="interior/bench" unique_id=1702015129]
 mesh = SubResource("BoxMesh_1tah1")
 
+[node name="bench2" type="StaticBody3D" parent="interior" unique_id=676094883]
+transform = Transform3D(0.9999999, 0, 0, 0, -4.3711385e-08, -0.9999999, 0, 0.9999999, -4.3711385e-08, 8.5, 0.7, 9.3)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="interior/bench2" unique_id=1201487544]
+shape = SubResource("BoxShape3D_ptndo")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="interior/bench2" unique_id=1570329798]
+mesh = SubResource("BoxMesh_1tah1")
+
 [node name="wall4" type="StaticBody3D" parent="interior" unique_id=1744425290]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.5, 0.7, 1.35)
 
@@ -196,3 +231,75 @@ shape = SubResource("BoxShape3D_bcrcy")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="interior/wall5" unique_id=962312061]
 mesh = SubResource("BoxMesh_ey4ok")
+
+[node name="platform" type="StaticBody3D" parent="interior" unique_id=1989317371]
+transform = Transform3D(-4.3711385e-08, -0.9999999, 4.3711385e-08, 0, -4.3711385e-08, -0.9999999, 0.9999999, -4.3711385e-08, 1.9106853e-15, 10, 1.5, -6.5)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="interior/platform" unique_id=1764438300]
+mesh = SubResource("BoxMesh_ptndo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="interior/platform" unique_id=332384413]
+shape = SubResource("BoxShape3D_xjcv6")
+
+[node name="ramp" type="StaticBody3D" parent="interior" unique_id=1495311705]
+transform = Transform3D(1.2586192e-07, -0.93969256, 0.34202012, 2.990035e-08, -0.34202012, -0.93969256, 0.9999999, 1.2849803e-07, -1.4950174e-08, 3.2502527, 0.3031851, -9.502634)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="interior/ramp" unique_id=382944231]
+mesh = SubResource("BoxMesh_ptndo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="interior/ramp" unique_id=1498937679]
+shape = SubResource("BoxShape3D_xjcv6")
+
+[node name="wall7" type="StaticBody3D" parent="interior" unique_id=1084953830]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.8521881, 3.5, -0.84939337)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="interior/wall7" unique_id=1193254783]
+shape = SubResource("BoxShape3D_1tah1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="interior/wall7" unique_id=300108886]
+mesh = SubResource("BoxMesh_vthf0")
+
+[node name="lights" type="Node3D" parent="interior" unique_id=210256956]
+
+[node name="light" type="SpotLight3D" parent="interior/lights" unique_id=1613593512]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.0061007, 6.8275313, -0.55500674)
+spot_range = 10.0
+spot_angle = 25.0
+
+[node name="light2" type="SpotLight3D" parent="interior/lights" unique_id=632597652]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 7.8136024, 6.827532, 6.79359)
+spot_range = 10.0
+spot_angle = 25.0
+
+[node name="light3" type="SpotLight3D" parent="interior/lights" unique_id=186257777]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.603973, 6.827532, 6.79359)
+spot_range = 10.0
+spot_angle = 25.0
+
+[node name="light4" type="SpotLight3D" parent="interior/lights" unique_id=562064052]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.603973, 6.827532, -5.1175475)
+spot_range = 10.0
+spot_angle = 25.0
+
+[node name="travelthing" parent="." unique_id=268673421 instance=ExtResource("1_ptndo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.1, 1.65, -6.251)
+
+[node name="environment" type="Node3D" parent="." unique_id=925757621]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="environment" unique_id=1074582304]
+environment = SubResource("Environment_vthf0")
+
+[node name="DirectionalLight3D_SKY" type="DirectionalLight3D" parent="environment" unique_id=874245170]
+transform = Transform3D(0.24778564, -0.70421034, 0.6653496, -0.93021435, 0.018990839, 0.36652505, -0.27074626, -0.7097374, -0.6503609, 0, 6.053662, 0)
+light_indirect_energy = 1.5
+light_volumetric_fog_energy = 4.0
+sky_mode = 2
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="environment" unique_id=538284551]
+transform = Transform3D(0.24778566, -0.7042104, 0.6653496, -0.624372, 0.40904665, 0.6654626, -0.7407847, -0.58031774, -0.3383333, 0, 6.053662, 0)
+light_color = Color(0.9076712, 0.7216539, 0.86106193, 1)
+light_energy = 0.2
+light_indirect_energy = 1.5
+light_volumetric_fog_energy = 4.0
+shadow_enabled = true
+sky_mode = 1
