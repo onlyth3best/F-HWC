@@ -152,8 +152,26 @@ shape = SubResource("BoxShape3D_ptndo")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="interior/wall2" unique_id=698648350]
 mesh = SubResource("BoxMesh_1tah1")
 
+[node name="desk" type="StaticBody3D" parent="interior" unique_id=1753748711]
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, -0.99999994, 0, 0.99999994, -4.3711385e-08, 7.7, 1.1, 2.7)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="interior/desk" unique_id=321479886]
+shape = SubResource("BoxShape3D_ptndo")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="interior/desk" unique_id=2078670996]
+mesh = SubResource("BoxMesh_1tah1")
+
+[node name="bench" type="StaticBody3D" parent="interior" unique_id=1968670300]
+transform = Transform3D(-4.371139e-08, 0.99999994, -4.3711385e-08, 0, -4.3711385e-08, -0.99999994, -1, -4.3711385e-08, 1.9106853e-15, 9.359, 0.7, 7.7)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="interior/bench" unique_id=1416101264]
+shape = SubResource("BoxShape3D_ptndo")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="interior/bench" unique_id=1702015129]
+mesh = SubResource("BoxMesh_1tah1")
+
 [node name="wall4" type="StaticBody3D" parent="interior" unique_id=1744425290]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.5372734, 0.7, 1.3467939)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.5, 0.7, 1.35)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="interior/wall4" unique_id=1931646269]
 shape = SubResource("BoxShape3D_ptndo")
@@ -171,7 +189,7 @@ shape = SubResource("BoxShape3D_bcrcy")
 mesh = SubResource("BoxMesh_ey4ok")
 
 [node name="wall5" type="StaticBody3D" parent="interior" unique_id=76377893]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.542311, 5.7, 1.3168337)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.5, 5.7, 1.35)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="interior/wall5" unique_id=340830422]
 shape = SubResource("BoxShape3D_bcrcy")
