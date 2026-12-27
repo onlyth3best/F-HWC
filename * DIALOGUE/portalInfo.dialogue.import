@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cr0ch3nj6uxu4"
+path="res://.godot/imported/portalInfo.dialogue-063d8c78df0feb40500eb0e4dac7e742.tres"
+
+[deps]
+
+source_file="res://* DIALOGUE/portalInfo.dialogue"
+dest_files=["res://.godot/imported/portalInfo.dialogue-063d8c78df0feb40500eb0e4dac7e742.tres"]
+
+[params]
+
+defaults=true

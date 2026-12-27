@@ -20,6 +20,7 @@ func interact():
 		print("dialogue has ended")
 		# let em move again
 		$"../../Player".set_physics_process(true)
+		State.numBoxes += 1
 	queue_free() # TO DELETE
 
 

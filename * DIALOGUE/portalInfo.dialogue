@@ -1,0 +1,20 @@
+~ start
+if State.boxstatus == "has":
+	PortalSystem: HELLO, PLAYER.
+	~ sequence
+	PortalSystem: HOW CAN I HELP?
+	- '#' OF BOXES COLLECTED?
+		PortalSystem: YOU HAVE COLLECTED {{State.numBoxes}} BOXES.
+		=> sequence
+	- '#' OF BOXES UNTIL NEXT LEVEL?
+		PortalSystem: YOU HAVE {{State.numBoxesUntilNext}} BOXES UNTIL THE NEXT LEVEL.
+		=> sequence
+	- NOTHING MORE.
+	if State.SeenMonster == "has":
+		- MONSTERS VANQUISHED?
+			PortalSystem: YOU HAVE VANQUISHED {{State.numMonsters}} FOES.
+			=> sequence
+	PortalSystem: THANK YOU FOR COMING, PLAYER.
+	=> END
+else:
+	PortalSystem: *broken machine noises*

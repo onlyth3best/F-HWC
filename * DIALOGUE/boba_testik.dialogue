@@ -21,11 +21,12 @@ elif State.boxstatus == "has":
 	[color=pink]Dr Marioposa[/color]: Just give me a moment, human, I'll set the portal screen up…
 	set State.boxstatus = "gave"
 	do InventoryHandler._remove_item_by_name("A Mysterious Box")
-	do State.portal.BoxIsCollectedSoPortalDoesTheThing()
+	# do State.portal.BoxIsCollectedSoPortalDoesTheThing()
 	=> END
 
 elif State.boxstatus == "gave":
 	[color=pink]Dr Mariposa[/color]: Thanks for the box! It should work now…
+	[color=pink]Dr Mariposa[/color]: Go interact with the portal!
 	=> END
 
 # - - - - - - - - - #

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bxb43lm5c6fmd"
+path="res://.godot/imported/travelDialogue.dialogue-6b37a460774e0867574c1ae94bd89ed4.tres"
+
+[deps]
+
+source_file="res://* DIALOGUE/travelDialogue.dialogue"
+dest_files=["res://.godot/imported/travelDialogue.dialogue-6b37a460774e0867574c1ae94bd89ed4.tres"]
+
+[params]
+
+defaults=true

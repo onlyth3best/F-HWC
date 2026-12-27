@@ -1,5 +1,9 @@
 extends CharacterBody3D
 
+# - - - - - #
+
+# - - - - - #
+
 const SPEED = 7.0
 const JUMP_VELOCITY = 4.5
 
@@ -21,6 +25,7 @@ func _process(_delta):
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	State.playererr = self
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.

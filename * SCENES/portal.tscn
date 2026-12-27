@@ -3,6 +3,8 @@
 [ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="1_2ebms"]
 [ext_resource type="Script" uid="uid://cqo65g8t6n6ag" path="res://* SCRIPTS/portal.gd" id="1_13xo1"]
 [ext_resource type="FontFile" uid="uid://w8v71bd8gbeb" path="res://* FILES/Misc/pixelated-times-new-roman.otf/pixelated-times-new-roman.otf" id="2_ej3mm"]
+[ext_resource type="PackedScene" uid="uid://cwhaqhejdj4ms" path="res://* SCENES/actionable.tscn" id="4_bw7a8"]
+[ext_resource type="Resource" uid="uid://cr0ch3nj6uxu4" path="res://* DIALOGUE/portalInfo.dialogue" id="5_ype7d"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ej3mm"]
 size = Vector3(2.5, 1.5, 0.1)
@@ -21,6 +23,9 @@ size = Vector3(2.25, 1.25, 0.13)
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_evtce"]
 viewport_path = NodePath("SubViewport")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ype7d"]
+size = Vector3(0.3, 0.2, 0.15)
 
 [node name="portal" type="Node3D" unique_id=1251403833]
 script = ExtResource("1_13xo1")
@@ -210,3 +215,10 @@ transform = Transform3D(0.19, 0, 0, 0, 0.19, 0, 0, 0, 0.19, 0, 0.009747982, -0.0
 flip_h = true
 texture_filter = 0
 texture = SubResource("ViewportTexture_evtce")
+
+[node name="Actionable" parent="." unique_id=1789794664 instance=ExtResource("4_bw7a8")]
+dialogue_resource = ExtResource("5_ype7d")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Actionable" unique_id=720269283]
+transform = Transform3D(6.35, 0, 0, 0, 6.35, 0, 0, 0, 6.35, 0, 0, 0)
+shape = SubResource("BoxShape3D_ype7d")

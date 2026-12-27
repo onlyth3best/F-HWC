@@ -124,7 +124,7 @@ jump={
 
 [internationalization]
 
-locale/translations_pot_files=PackedStringArray("res://* DIALOGUE/boba_testik.dialogue")
+locale/translations_pot_files=PackedStringArray("res://* DIALOGUE/boba_testik.dialogue", "res://* DIALOGUE/portalInfo.dialogue", "res://* DIALOGUE/travelDialogue.dialogue")
 
 [layer_names]
 
