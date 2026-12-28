@@ -1,5 +1,8 @@
 ~ start
-TravelSystem: (The machine buzzes at your touch.)
-- Open destination list?
-	do State.go_to_scene("res://* SCENES/transition.tscn")
-- TravelSystem:
+if State.boxstatus == "gave":
+	TravelSystem: (The machine buzzes at your touch.)
+	- Open destination list?
+		do State.go_to_scene("res://* SCENES/transition.tscn")
+	- TravelSystem:
+else:
+	TravelSystem: *creaking noises*

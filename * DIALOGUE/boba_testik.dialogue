@@ -27,7 +27,8 @@ elif State.boxstatus == "has":
 
 elif State.boxstatus == "gave":
 	[color=pink]Dr Mariposa[/color]: Thanks for the box! It should work now…
-	[color=pink]Dr Mariposa[/color]: Go interact with the portal!
+	[color=pink]Dr Mariposa[/color]: Go interact with the portal! It should work now-- it's suppose to show the stats of human officers here.
+	[color=pink]Dr Mariposa[/color]: And, the Travel System should allow you to collect boxes from bounties now.
 	=> END
 
 # - - - - - - - - - #

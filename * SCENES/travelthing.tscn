@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dk45qsygsdvhx" path="res://* SCRIPTS/travelthing.gd" id="1_c2eac"]
 [ext_resource type="PackedScene" uid="uid://cwhaqhejdj4ms" path="res://* SCENES/actionable.tscn" id="2_wncak"]
 [ext_resource type="Resource" uid="uid://bxb43lm5c6fmd" path="res://* DIALOGUE/travelDialogue.dialogue" id="3_v80uo"]
+[ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="4_v80uo"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_tyfq0"]
 height = 0.1
@@ -61,3 +62,9 @@ dialogue_resource = ExtResource("3_v80uo")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Actionable" unique_id=264086095]
 shape = SubResource("CylinderShape3D_wncak")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=341454885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1536288, 0)
+billboard = 1
+text = "Press ENTER to interact"
+font = ExtResource("4_v80uo")
