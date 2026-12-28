@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://clbf03b0gemha" path="res://* FILES/Models/garage_door_01/scene.gltf" id="1_fidy1"]
 [ext_resource type="FontFile" uid="uid://w8v71bd8gbeb" path="res://* FILES/Misc/pixelated-times-new-roman.otf/pixelated-times-new-roman.otf" id="1_rhvrg"]
-[ext_resource type="Script" uid="uid://cpjgm3jjb3x1" path="res://* SCENES/lever_stuff.gd" id="2_gow5w"]
+[ext_resource type="Script" uid="uid://cpjgm3jjb3x1" path="res://* SCRIPTS/lever_stuff.gd" id="2_gow5w"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_k1gdq"]
 size = Vector3(20, 0.1, 20)
@@ -44,6 +44,7 @@ size = Vector3(0.1, 0.25, 0.05)
 size = Vector3(0.1, 0.25, 0.05)
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_tyfq0"]
+radius = 0.4
 
 [node name="garageLevel" type="Node3D" unique_id=612191454]
 
@@ -117,7 +118,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.740528, 0.76993906, -5.853
 script = ExtResource("2_gow5w")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit1/leverStuff" unique_id=1364042891]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10799885, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10799885, 0, 0.106658936)
 shape = SubResource("SphereShape3D_tyfq0")
 
 [node name="garage_door" parent="garage_bit1" unique_id=695331563 instance=ExtResource("1_fidy1")]

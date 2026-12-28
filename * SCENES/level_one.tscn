@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://b28a64i76pi32" path="res://* SCENES/travelthing.tscn" id="1_ptndo"]
 [ext_resource type="PackedScene" uid="uid://dj1kv2xxrc3q7" path="res://* SCENES/Furniture/table.tscn" id="1_xjcv6"]
 [ext_resource type="PackedScene" uid="uid://bo601sc1lctw1" path="res://* SCENES/Furniture/chair.tscn" id="3_bcrcy"]
+[ext_resource type="PackedScene" uid="uid://7pef1c6hv61k" path="res://* SCENES/Player.tscn" id="5_bcrcy"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_k1gdq"]
 size = Vector3(20, 0.1, 20)
@@ -452,3 +453,6 @@ light_indirect_energy = 1.5
 light_volumetric_fog_energy = 4.0
 shadow_enabled = true
 sky_mode = 1
+
+[node name="Player" parent="." unique_id=1827641993 instance=ExtResource("5_bcrcy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8383265, 2.1466713, -6.5120707)
