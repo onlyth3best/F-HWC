@@ -1,5 +1,5 @@
 ~ start
-if State.boxstatus == "has":
+if State.boxstatus == "gave":
 	PortalSystem: HELLO, PLAYER.
 	~ sequence
 	PortalSystem: HOW CAN I HELP?
@@ -16,5 +16,13 @@ if State.boxstatus == "has":
 			=> sequence
 	PortalSystem: THANK YOU FOR COMING, PLAYER.
 	=> END
+
+if State.boxstatus == "has":
+	PortalSystem: *buzzing noises*
+	PortalSystem: *clanking*
+	[color=pink]Dr Mariposa[/color]: I'm fixing it, human, just give me one second.
+	=> END
+	
+
 else:
 	PortalSystem: *broken machine noises*
