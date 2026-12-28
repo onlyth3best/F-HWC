@@ -4,7 +4,7 @@ extends CharacterBody3D
 
 # - - - - - #
 
-const SPEED = 7.0
+const SPEED = 4.5
 const JUMP_VELOCITY = 4.5
 
 @export var camera : Camera3D

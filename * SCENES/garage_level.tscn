@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://clbf03b0gemha" path="res://* FILES/Models/garage_door_01/scene.gltf" id="1_fidy1"]
 [ext_resource type="FontFile" uid="uid://w8v71bd8gbeb" path="res://* FILES/Misc/pixelated-times-new-roman.otf/pixelated-times-new-roman.otf" id="1_rhvrg"]
 [ext_resource type="Script" uid="uid://cpjgm3jjb3x1" path="res://* SCRIPTS/lever_stuff.gd" id="2_gow5w"]
+[ext_resource type="PackedScene" uid="uid://7pef1c6hv61k" path="res://* SCENES/Player.tscn" id="4_pe7vv"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_k1gdq"]
 size = Vector3(20, 0.1, 20)
@@ -49,6 +50,7 @@ radius = 0.4
 [node name="garageLevel" type="Node3D" unique_id=612191454]
 
 [node name="floor" type="StaticBody3D" parent="." unique_id=1221722003]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 0, 0, 0)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="floor" unique_id=399633599]
 mesh = SubResource("BoxMesh_k1gdq")
@@ -57,6 +59,7 @@ mesh = SubResource("BoxMesh_k1gdq")
 shape = SubResource("BoxShape3D_k1gdq")
 
 [node name="garage_bit1" type="Node3D" parent="." unique_id=1647688040]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 0, 0, 0)
 
 [node name="wall2" type="StaticBody3D" parent="garage_bit1" unique_id=1666167136]
 transform = Transform3D(-4.371139e-08, 0, 0.99999994, 0, 0.99999994, 0, -1, 0, -4.3711385e-08, -9.794822, 1.5212944, -7.7310786)
@@ -121,5 +124,28 @@ script = ExtResource("2_gow5w")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10799885, 0, 0.106658936)
 shape = SubResource("SphereShape3D_tyfq0")
 
+[node name="InteractText" type="Label3D" parent="garage_bit1/leverStuff" unique_id=1337102242]
+text = "Press E to flip"
+
 [node name="garage_door" parent="garage_bit1" unique_id=695331563 instance=ExtResource("1_fidy1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.709651, 0.035214894, -5.6443043)
+
+[node name="Player" parent="." unique_id=1827641993 instance=ExtResource("4_pe7vv")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -13.017804, 0, -6.1842713)
+
+[node name="environment" type="Node3D" parent="." unique_id=370496335]
+
+[node name="DirectionalLight3D_SKY" type="DirectionalLight3D" parent="environment" unique_id=214933578]
+transform = Transform3D(0.24778564, -0.70421034, 0.6653496, -0.93021435, 0.018990839, 0.36652505, -0.27074626, -0.7097374, -0.6503609, 0, 6.053662, 0)
+light_indirect_energy = 1.5
+light_volumetric_fog_energy = 4.0
+sky_mode = 2
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="environment" unique_id=816171928]
+transform = Transform3D(0.24778566, -0.7042104, 0.6653496, -0.624372, 0.40904665, 0.6654626, -0.7407847, -0.58031774, -0.3383333, 0, 6.053662, 0)
+light_color = Color(0.9076712, 0.7216539, 0.86106193, 1)
+light_energy = 0.2
+light_indirect_energy = 1.5
+light_volumetric_fog_energy = 4.0
+shadow_enabled = true
+sky_mode = 1
