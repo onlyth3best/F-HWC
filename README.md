@@ -6,7 +6,7 @@ note: most of the art is just silly placeholders for now.
 <br/>TL;DR: be a postal worker in a haunted warehouse.
 
 ### why'd I make it?
-Originally, I just made this project for fun, since I had made a 3D Godot game previously but wanted to better my skills at it… also, I had the idea for this game in my head for a while, so it seemed like a good idea to put it to practise!
+Originally, I just made this project for fun, since I had made a 3D Godot game previously but wanted to better my skills at it… also, I had the idea for this game in my head for a while, so it seemed like a good idea to put it to practice!
 
 ### controls:
 - WASD / movement
