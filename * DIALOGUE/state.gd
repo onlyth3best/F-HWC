@@ -1,6 +1,5 @@
 extends Node
 
-
 #
 var numBoxes : int = 0
 var numBoxesUntilNext : int = 0
@@ -16,5 +15,5 @@ var playererr : CharacterBody3D = null
 func go_to_scene(path: String) -> void:
 	get_tree().call_deferred("change_scene_to_file", path)
 #
-
+var SpeakingDone : String = "false"
 var boxstatus : String = ""

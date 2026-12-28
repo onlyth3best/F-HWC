@@ -13,6 +13,7 @@ func _process(_delta: float) -> void:
 	pass
 	
 func interact():
+	$garage_creak.play()
 	if flip == 1:
 		$"../garage_door/AnimationPlayer".play("Door_001|Open")
 		flip = 0

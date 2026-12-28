@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://b0da5opdr5cc"]
 
 [ext_resource type="PackedScene" uid="uid://da0mfj16ebxoh" path="res://* SCENES/Furniture/small_box_template.tscn" id="1_1tah1"]
+[ext_resource type="Script" uid="uid://baw6kx76liiiy" path="res://* SCRIPTS/level_one.gd" id="1_ey4ok"]
 [ext_resource type="PackedScene" uid="uid://b28a64i76pi32" path="res://* SCENES/travelthing.tscn" id="1_ptndo"]
 [ext_resource type="PackedScene" uid="uid://dj1kv2xxrc3q7" path="res://* SCENES/Furniture/table.tscn" id="1_xjcv6"]
 [ext_resource type="PackedScene" uid="uid://bo601sc1lctw1" path="res://* SCENES/Furniture/chair.tscn" id="3_bcrcy"]
 [ext_resource type="PackedScene" uid="uid://7pef1c6hv61k" path="res://* SCENES/Player.tscn" id="5_bcrcy"]
+[ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="7_l6mr8"]
+[ext_resource type="PackedScene" uid="uid://bkhwgs4e3kc7n" path="res://* SCENES/Inventory.tscn" id="8_gox2f"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_k1gdq"]
 size = Vector3(20, 0.1, 20)
@@ -55,7 +58,7 @@ size = Vector3(4.5, 2.5, 0.2)
 offsets = PackedFloat32Array(0.13986014, 1)
 colors = PackedColorArray(0.053711012, 0.02162316, 0.17173028, 1, 1, 0.96862745, 0.92156863, 1)
 
-[sub_resource type="GradientTexture1D" id="GradientTexture1D_i8w0n"]
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_hfhhn"]
 gradient = SubResource("Gradient_x85m2")
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_ptndo"]
@@ -63,19 +66,20 @@ rayleigh_coefficient = 1.17
 rayleigh_color = Color(0.6751361, 0.34588733, 0.43815264, 1)
 mie_color = Color(0.7948871, 0.4054929, 0.25687292, 1)
 
-[sub_resource type="Sky" id="Sky_xjcv6"]
+[sub_resource type="Sky" id="Sky_l6mr8"]
 sky_material = SubResource("PhysicalSkyMaterial_ptndo")
 
 [sub_resource type="Environment" id="Environment_vthf0"]
 background_mode = 2
-sky = SubResource("Sky_xjcv6")
+sky = SubResource("Sky_l6mr8")
 sky_rotation = Vector3(0, 5.4681168, 0)
 ambient_light_sky_contribution = 0.7
 tonemap_mode = 3
 ssao_radius = 0.5
-adjustment_color_correction = SubResource("GradientTexture1D_i8w0n")
+adjustment_color_correction = SubResource("GradientTexture1D_hfhhn")
 
 [node name="level one" type="Node3D" unique_id=163076815]
+script = ExtResource("1_ey4ok")
 
 [node name="exterior" type="Node3D" parent="." unique_id=1625594219]
 
@@ -456,3 +460,33 @@ sky_mode = 1
 
 [node name="Player" parent="." unique_id=1827641993 instance=ExtResource("5_bcrcy")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8383265, 2.1466713, -6.5120707)
+
+[node name="Node2D" type="Control" parent="." unique_id=1334133919]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="crosshair" type="Label" parent="Node2D" unique_id=2040704319]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("7_l6mr8")
+theme_override_font_sizes/font_size = 21
+text = "x"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" parent="Node2D" unique_id=1755901107 instance=ExtResource("8_gox2f")]
+layout_mode = 1
+offset_left = 9.0
+offset_top = 42.0
+offset_right = 9.0
+offset_bottom = 42.0
