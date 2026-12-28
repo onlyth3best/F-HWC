@@ -2,7 +2,8 @@ made for fun!
 note: most of the art is just silly placeholders for now.
 
 ### what is it?
-…extreme courier delivery service, the average postal worker's experience! getting a job in today's harsh and sacrificial corporate environment is hard enough, but would you still stick with it even when it involved routine interactions with Eldrich horrors? TL;DR: be a postal worker in a haunted warehouse.
+…extreme courier delivery service, the average postal worker's experience! getting a job in today's harsh and sacrificial corporate environment is hard enough, but would you still stick with it even when it involved routine interactions with Eldrich horrors?
+<br/>TL;DR: be a postal worker in a haunted warehouse.
 
 ### why'd I make it?
 Originally, I just made this project for fun, since I had made a 3D Godot game previously but wanted to better my skills at it… also, I had the idea for this game in my head for a while, so it seemed like a good idea to put it to practise!
