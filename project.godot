@@ -26,7 +26,7 @@ State="*uid://uujijm6y2dvc"
 
 [dialogue_manager]
 
-runtime/balloon_path="res://* DIALOGUE/testing/balloon.tscn"
+runtime/balloon_path="uid://h1ja2ot08yi5"
 
 [display]
 

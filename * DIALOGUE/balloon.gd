@@ -1,6 +1,9 @@
 extends CanvasLayer
 ## A basic dialogue balloon for use with Dialogue Manager.
 
+#HEREHERE
+@onready var portrait_rect: TextureRect = %Portrait
+
 
 ## The dialogue resource
 @export var dialogue_resource: DialogueResource
@@ -82,12 +85,31 @@ func _ready() -> void:
 
 	mutation_cooldown.timeout.connect(_on_mutation_cooldown_timeout)
 	add_child(mutation_cooldown)
-
+	#HEREHERE
+	# -- #
 	if auto_start:
 		if not is_instance_valid(dialogue_resource):
 			assert(false, DMConstants.get_error_message(DMConstants.ERR_MISSING_RESOURCE_FOR_AUTOSTART))
 		start()
+# - - - - - - - - - - - - - #
 
+func portrait(path: String) -> void:
+	print("PORTRAIT CALLED | path: ", path, " | node: ", portrait_rect)
+	if portrait_rect == null:
+		return
+
+	if path.is_empty():
+		portrait_rect.texture = null
+		return
+
+	if ResourceLoader.exists(path):
+		portrait_rect.texture = load(path)
+		print("LOADED TEXTURE: ", portrait_rect.texture, " | size: ", portrait_rect.size, " | visible: ", portrait_rect.is_visible_in_tree())
+	else:
+		push_warning("Portrait not found: " + path)
+		portrait_rect.texture = null
+		
+# - - - - - - -
 
 
 func _process(_delta: float) -> void:
@@ -134,6 +156,7 @@ func apply_dialogue_line() -> void:
 
 	character_label.visible = not dialogue_line.character.is_empty()
 	character_label.text = tr(dialogue_line.character, "dialogue")
+
 
 	dialogue_label.hide()
 	dialogue_label.dialogue_line = dialogue_line

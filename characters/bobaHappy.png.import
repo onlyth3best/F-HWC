@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bb3ibaeax6j35"
-path="res://.godot/imported/Dr Mariposa_happy.png-d3f022c1437ecc918bf882e2c8893b2b.ctex"
+uid="uid://dy2am4ub6y6s5"
+path="res://.godot/imported/bobaHappy.png-63751b8d7a4863495232eb5857934704.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://characters/Dr Mariposa_happy.png"
-dest_files=["res://.godot/imported/Dr Mariposa_happy.png-d3f022c1437ecc918bf882e2c8893b2b.ctex"]
+source_file="res://characters/bobaHappy.png"
+dest_files=["res://.godot/imported/bobaHappy.png-63751b8d7a4863495232eb5857934704.ctex"]
 
 [params]
 

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://csvncyv4r1qn3"]
 
-[ext_resource type="Texture2D" uid="uid://bx7x4cx54iejx" path="res://* FILES/Art/idle.png" id="1_3bnpi"]
+[ext_resource type="Texture2D" uid="uid://cl6v8lboni81l" path="res://* FILES/Art/logo-normal.png" id="1_3bnpi"]
 [ext_resource type="Script" uid="uid://bs861ue7wjqnp" path="res://* SCRIPTS/boba_mariposa.gd" id="2_m7yji"]
 [ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="3_hhq7y"]
 
@@ -13,7 +13,8 @@ script = ExtResource("2_m7yji")
 transform = Transform3D(1, 0, 2.9802322e-08, 0, 0.99999994, 0, -2.9802322e-08, 0, 1, 0, 3.2020206, 0)
 billboard = 1
 modulate = Color(0.8994205, 0.67285764, 0.76941824, 1)
-text = "Dr Mariposa"
+text = "Dr Mariposa
+press ENTER to interact"
 font = ExtResource("3_hhq7y")
 font_size = 47
 outline_size = 1

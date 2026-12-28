@@ -1,23 +1,31 @@
 => start
 ~ start
+do portrait("res://characters/bobaNormal.png")
 if State.boxstatus != "has" and State.boxstatus != "gave":
+	???: (fyi, this character's icon is a placeholder)
 	???: [[Hi there|Hello|Howdy]], human, nice to see you've finally woken up!
 	???: …you were out for quite some time.
+	do portrait("res://characters/bobaHappy.png")
 	???: Very impressive, I must say, sleeping for that long.
 	- Who are you?
 		???: Oho, I suppose introductions are in order.
-		[color=pink]Dr Mariposa[/color]: [#portrait=happy] I'm Dr Mariposa, dear one! I've been the one in charge of here ever since…
+		[color=pink]Dr Mariposa[/color]: I'm Dr Mariposa, dear one! I've been the one in charge of here ever since…
+		do portrait("res://characters/bobaUnimpressed.png")
 		[color=pink]Dr Mariposa[/color]: Well, you don't need to know right now.
+		do portrait("res://characters/bobaNormal.png")
 	[color=pink]Dr Mariposa[/color]: The most important thing is, you know how to do your job, human.
 	[color=pink]Dr Mariposa[/color]: …Righht?
 	- Yep, I know!
 	- I… didn't read the job description [i]that[/i] thoroughly.
 		=> explanation
+	do portrait("res://characters/bobaHappy.png")
 	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf somewhere… it has the batteries I need to fix the screen behind you!
+	do portrait("res://characters/bobaNormal.png")
 	set State.SpeakingDone = "true"
 	=> END
 
 elif State.boxstatus == "has":
+	do portrait("res://characters/bobaNormal.png")
 	[color=pink]Dr Mariposa[/color]: I see you have the box on you! I'll take that now…
 	[color=pink]Dr Marioposa[/color]: Just give me a moment, human, I'll set the portal screen up…
 	set State.boxstatus = "gave"
@@ -26,23 +34,29 @@ elif State.boxstatus == "has":
 	=> END
 
 elif State.boxstatus == "gave":
+	do portrait("res://characters/bobaHappy.png")
 	[color=pink]Dr Mariposa[/color]: Thanks for the box! It should work now…
-	[color=pink]Dr Mariposa[/color]: Go interact with the portal! It should work now-- it's suppose to show the stats of human officers here.
+	[color=pink]Dr Mariposa[/color]: Go interact with the portal! It's suppose to show the stats of human officers here.
 	[color=pink]Dr Mariposa[/color]: And, the Travel System should allow you to collect boxes from bounties now.
+	set State.boxstatus = "gavetwo"
 	=> END
 
 # - - - - - - - - - #
 # inbetweens
 ~ explanation
+do portrait("res://characters/bobaUnimpressed.png")
 [color=pink]Dr Mariposa[/color]: Oh, well, nobody's perfect. Let's see…
+do portrait("res://characters/bobaNormal.png")
 [color=pink]Dr Mariposa[/color]: Here's what you do: when you're ready, press the big red button to open the gate to the warehouse.
 [color=pink]Dr Mariposa[/color]: Then, you find the post required and pick it up [E/Right Click]! Got it?
 - Right!
+	do portrait("res://characters/bobaHappy.png")
 	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf.
 	=> END
 - Could I hear that again? => explanation
 
 ~ take_box
-You: [i]This must be where she wanted me to look…[/i]
+do portrait("res://characters/bobaHappy.png")
+[color=pink]Dr Mariposa[/color]: Yep! That's the one.
 set State.boxstatus = "has"
 => END

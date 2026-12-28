@@ -17,3 +17,11 @@ func go_to_scene(path: String) -> void:
 #
 var SpeakingDone : String = "false"
 var boxstatus : String = ""
+
+
+# ---hmm trying something w portrits
+
+signal portrait_changed(path: String)
+
+func portrait(path: String) -> void:
+	portrait_changed.emit(path)
