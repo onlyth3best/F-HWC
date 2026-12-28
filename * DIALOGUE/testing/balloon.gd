@@ -138,11 +138,18 @@ func apply_dialogue_line() -> void:
 	# HEREHERE
 	# - - - - - - - #
 	# - - - - - - - #
-	var portrait_path: String = "res://characters/%s.png" % dialogue_line.character.to_lower()
-	if FileAccess.file_exists(portrait_path):
-		portrait.texture = load(portrait_path)
+	# Inside the dialogue_line setter:
+	var image_name := ""
+	for tag in dialogue_line.tags:
+		if tag.begins_with("portrait="):
+			image_name = tag.trim_prefix("portrait=")
+
+	if image_name != "":
+		portrait.texture = load("res://assets/portraits/%s.png" % image_name)
+		portrait.show()
 	else:
-		portrait.texture = null
+		portrait.hide()
+
 	#
 
 	dialogue_label.hide()

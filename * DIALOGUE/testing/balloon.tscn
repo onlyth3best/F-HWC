@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://rqs8fs7gxf5x"]
 
 [ext_resource type="Script" uid="uid://bvekl7dth0510" path="res://* DIALOGUE/testing/balloon.gd" id="1_36de5"]
+[ext_resource type="FontFile" uid="uid://w8v71bd8gbeb" path="res://* FILES/Misc/pixelated-times-new-roman.otf/pixelated-times-new-roman.otf" id="2_5j41w"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/nodes/dialogue_label/dialogue_label.tscn" id="2_a8ve6"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd" id="3_72ixx"]
 
@@ -148,8 +149,8 @@ layout_mode = 2
 
 [node name="Portrait" type="TextureRect" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=159756692]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(150, 150)
-custom_maximum_size = Vector2(150, 150)
+custom_minimum_size = Vector2(70, 0)
+custom_maximum_size = Vector2(100, 150)
 layout_mode = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=1890134056]
@@ -161,6 +162,8 @@ unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0.501961)
 layout_mode = 2
 mouse_filter = 1
+theme_override_fonts/normal_font = ExtResource("2_5j41w")
+theme_override_font_sizes/normal_font_size = 33
 bbcode_enabled = true
 text = "Character"
 fit_content = true
@@ -170,6 +173,8 @@ scroll_active = false
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_fonts/normal_font = ExtResource("2_5j41w")
+theme_override_font_sizes/normal_font_size = 47
 text = "Dialogue..."
 
 [node name="Control" type="Control" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=418507161]

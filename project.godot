@@ -55,7 +55,8 @@ folder_colors={
 "res://* SCENES/": "orange",
 "res://* SCENES/CHARACTERS/": "yellow",
 "res://* SCENES/Furniture/": "yellow",
-"res://* SCRIPTS/": "orange"
+"res://* SCRIPTS/": "orange",
+"res://characters/": "pink"
 }
 
 [gui]
