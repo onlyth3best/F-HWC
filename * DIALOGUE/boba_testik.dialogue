@@ -16,8 +16,11 @@ if State.boxstatus != "has" and State.boxstatus != "gave":
 	[color=pink]Dr Mariposa[/color]: The most important thing is, you know how to do your job, human.
 	[color=pink]Dr Mariposa[/color]: …Righht?
 	- Yep, I know!
+		=> somethingg
 	- I… didn't read the job description [i]that[/i] thoroughly.
 		=> explanation
+	=> END
+	~ somethingg
 	do portrait("res://characters/bobaHappy.png")
 	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf somewhere… it has the batteries I need to fix the screen behind you!
 	do portrait("res://characters/bobaNormal.png")
@@ -59,8 +62,9 @@ do portrait("res://characters/bobaNormal.png")
 - Right!
 	do portrait("res://characters/bobaHappy.png")
 	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf.
-	=> END
+	=> somethingg
 - Could I hear that again? => explanation
+=> END
 
 ~ take_box
 do portrait("res://characters/bobaHappy.png")

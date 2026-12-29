@@ -346,6 +346,98 @@ stream = SubResource("AudioStreamRandomizer_l24ko")
 [node name="garage_door" parent="garage_bit3" unique_id=1551656718 instance=ExtResource("1_fidy1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.709651, 0.035214894, -5.6443043)
 
+[node name="garage_bit4" type="Node3D" parent="." unique_id=1752249250]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 8.810952, 0, 0)
+
+[node name="wall2" type="StaticBody3D" parent="garage_bit4" unique_id=52301491]
+transform = Transform3D(-4.371139e-08, 0, 0.99999994, 0, 0.99999994, 0, -1, 0, -4.3711385e-08, -9.794822, 1.5212944, -7.7310786)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit4/wall2" unique_id=1901344446]
+shape = SubResource("BoxShape3D_fidy1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit4/wall2" unique_id=1660346240]
+mesh = SubResource("BoxMesh_rhvrg")
+
+[node name="wall3" type="StaticBody3D" parent="garage_bit4" unique_id=345438167]
+transform = Transform3D(-4.371138e-08, -0.9999999, 0, 0.258819, -1.131334e-08, 0.96592563, -0.96592563, 4.2221956e-08, 0.258819, -8.651884, 2.272849, -6.489886)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit4/wall3" unique_id=1679091397]
+shape = SubResource("BoxShape3D_rhvrg")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit4/wall3" unique_id=103609022]
+transform = Transform3D(1.0000001, 3.5527137e-15, 0, -7.1054274e-15, 1, 0, 0, -8.881784e-16, 1.0000001, 0, 0.01505661, 0)
+mesh = SubResource("BoxMesh_gow5w")
+
+[node name="frame" type="StaticBody3D" parent="garage_bit4" unique_id=474168837]
+transform = Transform3D(1, 8.881784e-16, -3.5527137e-15, -3.0263587e-17, 1.0000001, 0, 3.7825912e-15, 0, 1.0000001, -9.593102, 1.7999275, -5.569231)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit4/frame" unique_id=1569435743]
+shape = SubResource("BoxShape3D_jrb86")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit4/frame" unique_id=1956169289]
+mesh = SubResource("BoxMesh_evtce")
+
+[node name="num" type="Label3D" parent="garage_bit4/frame" unique_id=514922266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05229473, -0.03189516, 0.025846004)
+text = "02"
+font = ExtResource("1_rhvrg")
+font_size = 90
+outline_size = 3
+
+[node name="lever" type="StaticBody3D" parent="garage_bit4" unique_id=1423855447]
+transform = Transform3D(1, 8.881784e-16, -3.5527137e-15, -3.0263587e-17, 1.0000001, 0, 3.7825912e-15, 0, 1.0000001, -9.578729, 0.7848724, -5.569231)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit4/lever" unique_id=1156173671]
+shape = SubResource("BoxShape3D_gow5w")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit4/lever" unique_id=1575690034]
+material_override = SubResource("StandardMaterial3D_pe7vv")
+mesh = SubResource("BoxMesh_pe7vv")
+
+[node name="levermode1" type="StaticBody3D" parent="garage_bit4" unique_id=1460040407]
+transform = Transform3D(1, 8.881784e-16, -3.5527137e-15, -3.2619751e-15, -0.49941835, -0.8663611, -1.9153145e-15, 0.8663611, -0.49941835, -9.578729, 0.72787976, -5.5064063)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit4/levermode1" unique_id=922149068]
+shape = SubResource("BoxShape3D_djdax")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit4/levermode1" unique_id=1722712753]
+material_override = SubResource("StandardMaterial3D_pe7vv")
+mesh = SubResource("BoxMesh_m8oe8")
+
+[node name="levermode2" type="StaticBody3D" parent="garage_bit4" unique_id=2045272893]
+transform = Transform3D(1, 1.4361707e-07, 6.696974e-08, 6.696973e-08, -0.76604456, 0.64278764, 1.4361706e-07, -0.64278764, -0.76604456, -9.578729, 0.8408658, -5.505701)
+visible = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit4/levermode2" unique_id=2088191349]
+shape = SubResource("BoxShape3D_djdax")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit4/levermode2" unique_id=780634881]
+material_override = SubResource("StandardMaterial3D_pe7vv")
+mesh = SubResource("BoxMesh_m8oe8")
+
+[node name="leverStuff" type="Area3D" parent="garage_bit4" unique_id=1792019454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.740528, 0.76993906, -5.8530755)
+script = ExtResource("2_gow5w")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit4/leverStuff" unique_id=718061577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10799885, 0, 0.106658936)
+shape = SubResource("SphereShape3D_tyfq0")
+
+[node name="InteractText" type="Label3D" parent="garage_bit4/leverStuff" unique_id=2017065084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13759327, 0.26302475, 0.4079466)
+billboard = 1
+texture_filter = 2
+text = "Flip?"
+font = ExtResource("3_djdax")
+font_size = 18
+
+[node name="garage_creak" type="AudioStreamPlayer3D" parent="garage_bit4/leverStuff" unique_id=2144427549]
+transform = Transform3D(0.71428555, 0.00010640484, -0.0005065295, -0.00010588552, 0.7142854, 0.00073229306, 0.0005066383, -0.0007322178, 0.7142852, 0.9386196, 0.26039833, 0.17887115)
+stream = SubResource("AudioStreamRandomizer_l24ko")
+
+[node name="garage_door" parent="garage_bit4" unique_id=145539112 instance=ExtResource("1_fidy1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.709651, 0.035214894, -5.6443043)
+
 [node name="Player" parent="." unique_id=1827641993 instance=ExtResource("4_pe7vv")]
 transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, -13.017804, 0, -6.1842713)
 
