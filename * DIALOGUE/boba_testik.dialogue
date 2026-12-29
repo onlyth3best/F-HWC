@@ -1,7 +1,7 @@
 => start
 ~ start
 do portrait("res://characters/bobaNormal.png")
-if State.boxstatus != "has" and State.boxstatus != "gave":
+if State.boxstatus == "none":
 	???: (fyi, this character's icon is a placeholder)
 	???: [[Hi there|Hello|Howdy]], human, nice to see you've finally woken up!
 	???: …you were out for quite some time.
@@ -41,12 +41,16 @@ elif State.boxstatus == "gave":
 	[color=pink]Dr Mariposa[/color]: Thanks for the box! It should work now…
 	do portrait("res://characters/bobaNormal.png")
 	[color=pink]Dr Mariposa[/color]: Go interact with the portal! It's suppose to show the stats of human officers here.
-	[color=pink]Dr Mariposa[/color]: And, the Travel System should allow you to collect boxes from external bounties now.
+	[color=pink]Dr Mariposa[/color]: And, the Travel System should allow you to collect boxes from external bounties now. Don't worry about them showing up in your inventory…
+	[color=pink]Dr Mariposa[/color]: They automatically get sent here…
+	- How?
+	do portrait("res://characters/bobaUnimpressed.png")
+	[color=pink]Dr Mariposa[/color]: Uh… by… magic… or something… anyways…
 	do portrait("res://characters/bobaDevious.png")
 	[color=pink]Dr Mariposa[/color]: Consider this your… [i]trial run[/i], so to speak. For now, I'll task you to collect items from our workplace friends.
 	[color=pink]Dr Mariposa[/color]: ...
 	do portrait("res://characters/bobaHappy.png")
-	[color=pink]Dr Mariposa[/color]: We'll see how you fare with that!
+	[color=pink]Dr Mariposa[/color]: We'll see how well you fare with that!
 	do portrait("res://characters/bobaNormal.png")
 	set State.boxstatus = "gavetwo"
 	=> END
@@ -70,3 +74,4 @@ do portrait("res://characters/bobaHappy.png")
 [color=pink]Dr Mariposa[/color]: Yep! That's the one.
 set State.boxstatus = "has"
 => END
+

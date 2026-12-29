@@ -16,7 +16,7 @@ func go_to_scene(path: String) -> void:
 	get_tree().call_deferred("change_scene_to_file", path)
 #
 var SpeakingDone : String = "false"
-var boxstatus : String = ""
+var boxstatus : String = "none"
 
 
 # ---hmm trying something w portrits

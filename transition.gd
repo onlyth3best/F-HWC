@@ -27,3 +27,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		else:
 			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
+
+func _on_garage_pressed() -> void:
+	get_tree().change_scene_to_file("res://* SCENES/garage_level.tscn")

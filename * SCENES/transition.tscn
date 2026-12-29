@@ -130,8 +130,7 @@ theme_override_font_sizes/font_size = 70
 theme_override_styles/normal = SubResource("StyleBoxFlat_1vgxi")
 text = "The Workplace"
 
-[node name="LevelOne2" type="Button" parent="." unique_id=1745175768]
-visible = false
+[node name="Garage" type="Button" parent="." unique_id=1745175768]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -148,7 +147,7 @@ theme = SubResource("Theme_i5bne")
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 70
 theme_override_styles/normal = SubResource("StyleBoxFlat_1vgxi")
-text = "#2"
+text = "Garage Level"
 
 [node name="LevelOne3" type="Button" parent="." unique_id=1584706834]
 visible = false
@@ -178,7 +177,15 @@ offset_right = 291.0
 offset_bottom = 166.0
 theme_override_fonts/font = ExtResource("4_1vgxi")
 theme_override_font_sizes/font_size = 40
-text = "psst… press ESC to select buttons…"
+text = "psst… press ESC to select buttons…
+
+also, for now, this is kind of all there
+is to the demo? you can move around
+between prototype levels currently; I
+am planning to continue development
+on the monsters that the player would
+encounter!"
 
 [connection signal="pressed" from="BackHome" to="." method="_on_back_home_pressed"]
 [connection signal="pressed" from="LevelOne" to="." method="_on_level_one_pressed"]
+[connection signal="pressed" from="Garage" to="." method="_on_garage_pressed"]

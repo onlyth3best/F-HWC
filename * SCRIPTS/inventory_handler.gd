@@ -12,10 +12,22 @@ var freeslots = []
 var occupiedslots = []
 
 # Called when the node enters the scene tree for the first time.
+"""
 func _ready() -> void:
 	pass
+"""
+
+func _ready():
+	InventoryHandler.freeslots.clear()
+	InventoryHandler.occupiedslots.clear()
+	
+	# current scene slot labels, trying sum rn
+	InventoryHandler.freeslots = [S1, S2, S3, S4, S5, S6, S7]
 
 func _add_item(item_name: String):
+	# trying sum more
+	freeslots = freeslots.filter(func(slot): return is_instance_valid(slot))
+	#
 	if freeslots.is_empty():
 		print("Inventory is full!")
 		return

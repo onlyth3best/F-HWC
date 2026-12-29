@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://cpjgm3jjb3x1" path="res://* SCRIPTS/lever_stuff.gd" id="2_gow5w"]
 [ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="3_djdax"]
 [ext_resource type="PackedScene" uid="uid://7pef1c6hv61k" path="res://* SCENES/Player.tscn" id="4_pe7vv"]
+[ext_resource type="PackedScene" uid="uid://b28a64i76pi32" path="res://* SCENES/travelthing.tscn" id="8_3hfwe"]
 [ext_resource type="PackedScene" uid="uid://bkhwgs4e3kc7n" path="res://* SCENES/Inventory.tscn" id="8_l24ko"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_k1gdq"]
@@ -487,3 +488,6 @@ offset_left = 9.0
 offset_top = 42.0
 offset_right = 9.0
 offset_bottom = 42.0
+
+[node name="travelthing" parent="." unique_id=268673421 instance=ExtResource("8_3hfwe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35053706, 0)
