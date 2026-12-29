@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bpi20q8uo2015"
+path="res://.godot/imported/bleep026.mp3-1507feb2a855d216484ccab981ce79f3.mp3str"
+
+[deps]
+
+source_file="res://* FILES/Sound/mp3/bleep026.mp3"
+dest_files=["res://.godot/imported/bleep026.mp3-1507feb2a855d216484ccab981ce79f3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

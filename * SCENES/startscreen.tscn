@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://cgbmnfslnjcm0" path="res://* SCRIPTS/scroller.gd" id="3_0h43o"]
 [ext_resource type="Texture2D" uid="uid://cl6v8lboni81l" path="res://* FILES/Art/logo-normal.png" id="3_sl6rc"]
 [ext_resource type="FontFile" uid="uid://bv2rlfe1s3opa" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437.ttf" id="5_0h43o"]
+[ext_resource type="PackedScene" uid="uid://bjfhfcd18tpcl" path="res://* SCENES/muzika.tscn" id="7_5y5e8"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sl6rc"]
 load_path = "res://.godot/imported/logo.png-cbc764efc0544ef8485e3247e3436a1e.ctex"
@@ -153,4 +154,4 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.42029446, 0.44508415, 0.26806515, 1)
 
-[node name="muzika" type="AudioStreamPlayer" parent="." unique_id=1116080297]
+[node name="muzika" parent="." unique_id=1634450730 instance=ExtResource("7_5y5e8")]
