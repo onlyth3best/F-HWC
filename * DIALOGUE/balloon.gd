@@ -161,6 +161,13 @@ func apply_dialogue_line() -> void:
 
 	character_label.visible = not dialogue_line.character.is_empty()
 	character_label.text = tr(dialogue_line.character, "dialogue")
+	# HEREHERE
+	character_label.visible = not dialogue_line.character.is_empty()
+	character_label.text = tr(dialogue_line.character, "dialogue")
+	if talk_sound != null:
+		var clean_name := _strip_bbcode(dialogue_line.character)
+		talk_sound.stream = character_voices.get(clean_name, default_voice)
+	# HEREHERE
 
 
 	dialogue_label.hide()
@@ -265,9 +272,14 @@ func set_talk_sound(path: String):
 """
 
 func _on_dialogue_label_spoke(letter: String, letter_index: int, speed: float) -> void:
-	if letter in [""]:
+	if letter in [" ", ".", ",", "!", "?"]:
 		return
 		
 	if talk_sound != null and talk_sound.stream != null:
 		talk_sound.pitch_scale = randf_range(0.95, 1.05)
 		talk_sound.play()
+
+func _strip_bbcode(text: String) -> String:
+	var regex := RegEx.new()
+	regex.compile("\\[.*?\\]")
+	return regex.sub(text, "", true).strip_edges()

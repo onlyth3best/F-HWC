@@ -155,3 +155,4 @@ grow_vertical = 2
 color = Color(0.42029446, 0.44508415, 0.26806515, 1)
 
 [node name="muzika" parent="." unique_id=1634450730 instance=ExtResource("7_5y5e8")]
+autoplay = false
