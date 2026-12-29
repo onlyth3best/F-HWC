@@ -2,14 +2,17 @@ extends Area3D
 
 const Balloon = preload("res://* DIALOGUE/balloon.tscn")
 
-@onready var player = State.playererr
+#@onready var player = State.playererr
 
 @export var dialogue_resource: DialogueResource #dialog file
 @export var dialogue_start: String = "start" #where to start from in the file itself !!
 
 func action() -> void:
+	var current_player = State.playererr
+	
 	# ------- physics ------- #
-	player.set_physics_process(false)
+	if is_instance_valid(current_player):
+		current_player.set_physics_process(false)
 	# ------- physics end ------- #
 	
 	var balloon: Node = Balloon.instantiate()
@@ -18,6 +21,6 @@ func action() -> void:
 	
 	# ------- physics ------- #
 	var ended_resource: DialogueResource = await DialogueManager.dialogue_ended
-	if ended_resource == dialogue_resource:
-		player.set_physics_process(true)
+	if ended_resource == dialogue_resource and is_instance_valid(current_player):
+		current_player.set_physics_process(true)
 	# ------- physics end ------- #

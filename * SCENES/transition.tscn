@@ -131,6 +131,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_1vgxi")
 text = "The Workplace"
 
 [node name="LevelOne2" type="Button" parent="." unique_id=1745175768]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -150,6 +151,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_1vgxi")
 text = "#2"
 
 [node name="LevelOne3" type="Button" parent="." unique_id=1584706834]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5

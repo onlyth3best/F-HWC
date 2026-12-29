@@ -272,7 +272,7 @@ func set_talk_sound(path: String):
 """
 
 func _on_dialogue_label_spoke(letter: String, letter_index: int, speed: float) -> void:
-	if letter in [" ", ".", ",", "!", "?"]:
+	if letter in [" ", ",", "!", "?"]:
 		return
 		
 	if talk_sound != null and talk_sound.stream != null:

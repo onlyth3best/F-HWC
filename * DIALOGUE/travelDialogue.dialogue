@@ -3,6 +3,6 @@ if State.boxstatus == "gavetwo":
 	TravelSystem: (The machine buzzes at your touch.)
 	- Open destination list?
 		do State.go_to_scene("res://* SCENES/transition.tscn")
-	- TravelSystem:
+	- Leave?
 else:
 	TravelSystem: *creaking noises*

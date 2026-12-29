@@ -261,7 +261,7 @@ script = ExtResource("3_a1f26")
 [node name="InteractText" type="Label3D" parent="box3" unique_id=124088479]
 transform = Transform3D(0.99999976, 0, -1.4901161e-08, 0, 1, 0, 1.4901161e-08, 0, 0.99999976, -0.07764578, 0.5896349, 0.2897768)
 billboard = 1
-text = "Press E to interact"
+text = "Interact?"
 font = ExtResource("4_put0n")
 font_size = 21
 outline_size = 5

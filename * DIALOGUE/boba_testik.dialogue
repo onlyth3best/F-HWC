@@ -61,7 +61,6 @@ do portrait("res://characters/bobaNormal.png")
 [color=pink]Dr Mariposa[/color]: Then, you find the post required and pick it up [E/Right Click]! Got it?
 - Right!
 	do portrait("res://characters/bobaHappy.png")
-	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf.
 	=> somethingg
 - Could I hear that again? => explanation
 => END
