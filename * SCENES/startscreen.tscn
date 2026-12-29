@@ -152,3 +152,5 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.42029446, 0.44508415, 0.26806515, 1)
+
+[node name="muzika" type="AudioStreamPlayer" parent="." unique_id=1116080297]
