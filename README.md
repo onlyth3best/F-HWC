@@ -10,7 +10,7 @@ Originally, I just made this project for fun, since I had made a 3D Godot game p
 
 ### controls:
 - WASD / movement
-- E or Left Click / interaction
+- E or Left Click or Enter/ interaction
 - Enter / dialogue
 
 - Q / quit game
