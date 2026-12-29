@@ -3,6 +3,11 @@ extends CanvasLayer
 
 #HEREHERE
 @onready var portrait_rect: TextureRect = %Portrait
+@onready var talk_sound: AudioStreamPlayer = %TalkSound
+@export var character_voices: Dictionary[String, AudioStream] = {}
+@export var default_voice: AudioStream
+
+
 
 
 ## The dialogue resource
@@ -241,3 +246,28 @@ func _on_responses_menu_response_selected(response: DialogueResponse) -> void:
 
 
 #endregion
+
+# - - - - - - - - - - - - - #
+"""
+func set_talk_sound(path: String):
+	if talk_sound == null:
+		return
+	
+	if path.is_empty():
+		talk_sound.stream = null
+		return
+	
+	if ResourceLoader.exists(path):
+		talk_sound.stream = load(path)
+	else:
+		push_warning("sound not found! @" + path)
+		talk_sound.stream = null
+"""
+
+func _on_dialogue_label_spoke(letter: String, letter_index: int, speed: float) -> void:
+	if letter in [""]:
+		return
+		
+	if talk_sound != null and talk_sound.stream != null:
+		talk_sound.pitch_scale = randf_range(0.95, 1.05)
+		talk_sound.play()
