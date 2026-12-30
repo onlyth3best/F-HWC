@@ -1,13 +1,21 @@
-extends Control
+extends VBoxContainer
 
+@onready var slots: Array[RichTextLabel] = [
+	$Slot1/Slot1Text,
+	$Slot2/Slot2Text,
+	$Slot3/Slot3Text,
+	$Slot4/Slot4Text,
+	$Slot5/Slot5Text,
+	$Slot6/Slot6Text,
+	$Slot7/Slot7Text
+]
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	# Listen for changes from the global InventoryHandler
+	InventoryHandler.inventory_updated.connect(_update_ui)
+	# Sync UI immediately when the scene loads
+	_update_ui(InventoryHandler.items)
 
-var see_inv = true
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	if Input.is_action_just_pressed("inventory"):
-		see_inv = !see_inv
-		$Panel.visible = see_inv
+func _update_ui(current_items: Array[String]) -> void:
+	for i in range(slots.size()):
+		slots[i].text = current_items[i]

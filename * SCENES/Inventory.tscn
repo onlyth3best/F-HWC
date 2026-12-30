@@ -1,9 +1,7 @@
 [gd_scene format=3 uid="uid://bkhwgs4e3kc7n"]
 
-[ext_resource type="Script" uid="uid://bc78isuxk47qr" path="res://* SCRIPTS/inventory_handler.gd" id="1_d0y1t"]
 [ext_resource type="Script" uid="uid://c3r701p2g1fvv" path="res://* SCRIPTS/inventoryControl.gd" id="1_e2wdq"]
 [ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="1_hb0tv"]
-[ext_resource type="Script" uid="uid://dljn0ftgbaum5" path="res://* SCRIPTS/slotStuff.gd" id="2_4fn2y"]
 [ext_resource type="FontFile" uid="uid://bv2rlfe1s3opa" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437.ttf" id="2_6nbai"]
 [ext_resource type="FontFile" uid="uid://w8v71bd8gbeb" path="res://* FILES/Misc/pixelated-times-new-roman.otf/pixelated-times-new-roman.otf" id="4_1p0dn"]
 
@@ -34,7 +32,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-script = ExtResource("1_e2wdq")
 
 [node name="Panel" type="Panel" parent="." unique_id=207823995]
 custom_minimum_size = Vector2(135, 264)
@@ -68,7 +65,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 theme_override_constants/separation = 7
-script = ExtResource("1_d0y1t")
+script = ExtResource("1_e2wdq")
 
 [node name="Slot1" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=968561763]
 layout_mode = 2
@@ -91,7 +88,6 @@ theme_override_colors/default_color = Color(1, 1, 1, 0.90588236)
 bbcode_enabled = true
 text = "[empty]"
 vertical_alignment = 1
-script = ExtResource("2_4fn2y")
 
 [node name="Slot2" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=303363026]
 layout_mode = 2
@@ -114,7 +110,6 @@ theme_override_colors/default_color = Color(1, 1, 1, 0.90588236)
 bbcode_enabled = true
 text = "[empty]"
 vertical_alignment = 1
-script = ExtResource("2_4fn2y")
 
 [node name="Slot3" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=1661584658]
 layout_mode = 2
@@ -137,7 +132,6 @@ theme_override_colors/default_color = Color(1, 1, 1, 0.90588236)
 bbcode_enabled = true
 text = "[empty]"
 vertical_alignment = 1
-script = ExtResource("2_4fn2y")
 
 [node name="Slot4" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=758517931]
 layout_mode = 2
@@ -160,7 +154,6 @@ theme_override_colors/default_color = Color(1, 1, 1, 0.90588236)
 bbcode_enabled = true
 text = "[empty]"
 vertical_alignment = 1
-script = ExtResource("2_4fn2y")
 
 [node name="Slot5" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=2039767888]
 layout_mode = 2
@@ -183,7 +176,6 @@ theme_override_colors/default_color = Color(1, 1, 1, 0.90588236)
 bbcode_enabled = true
 text = "[empty]"
 vertical_alignment = 1
-script = ExtResource("2_4fn2y")
 
 [node name="Slot6" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=308863827]
 layout_mode = 2
@@ -206,7 +198,6 @@ theme_override_colors/default_color = Color(1, 1, 1, 0.90588236)
 bbcode_enabled = true
 text = "[empty]"
 vertical_alignment = 1
-script = ExtResource("2_4fn2y")
 
 [node name="Slot7" type="HBoxContainer" parent="Panel/VBoxContainer" unique_id=279596754]
 layout_mode = 2
@@ -229,7 +220,6 @@ theme_override_colors/default_color = Color(1, 1, 1, 0.90588236)
 bbcode_enabled = true
 text = "[empty]"
 vertical_alignment = 1
-script = ExtResource("2_4fn2y")
 
 [node name="Inv_Label" type="Label" parent="." unique_id=706959890]
 layout_mode = 1

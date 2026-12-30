@@ -1,4 +1,3 @@
-=> start
 ~ start
 do portrait("res://characters/bobaNormal.png")
 if State.boxstatus == "none":
@@ -19,13 +18,6 @@ if State.boxstatus == "none":
 		=> somethingg
 	- I… didn't read the job description [i]that[/i] thoroughly.
 		=> explanation
-	=> END
-	~ somethingg
-	do portrait("res://characters/bobaHappy.png")
-	[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf somewhere… it has the batteries I need to fix the screen behind you!
-	do portrait("res://characters/bobaNormal.png")
-	set State.SpeakingDone = "true"
-	=> END
 
 elif State.boxstatus == "has":
 	do portrait("res://characters/bobaNormal.png")
@@ -44,8 +36,8 @@ elif State.boxstatus == "gave":
 	[color=pink]Dr Mariposa[/color]: And, the Travel System should allow you to collect boxes from external bounties now. Don't worry about them showing up in your inventory…
 	[color=pink]Dr Mariposa[/color]: They automatically get sent here…
 	- How?
-	do portrait("res://characters/bobaUnimpressed.png")
-	[color=pink]Dr Mariposa[/color]: Uh… by… magic… or something… anyways…
+		do portrait("res://characters/bobaUnimpressed.png")
+		[color=pink]Dr Mariposa[/color]: Uh… by… magic… or something… anyways…
 	do portrait("res://characters/bobaDevious.png")
 	[color=pink]Dr Mariposa[/color]: Consider this your… [i]trial run[/i], so to speak. For now, I'll task you to collect items from our workplace friends.
 	[color=pink]Dr Mariposa[/color]: ...
@@ -55,8 +47,19 @@ elif State.boxstatus == "gave":
 	set State.boxstatus = "gavetwo"
 	=> END
 
+else:
+	=> ending
+
 # - - - - - - - - - #
 # inbetweens
+
+~ somethingg
+do portrait("res://characters/bobaHappy.png")
+[color=pink]Dr Mariposa[/color]: Great! For now, I'd like a package that's centered on the lowest shelf somewhere… it has the batteries I need to fix the screen behind you!
+do portrait("res://characters/bobaNormal.png")
+set State.SpeakingDone = "true"
+=> END
+
 ~ explanation
 do portrait("res://characters/bobaUnimpressed.png")
 [color=pink]Dr Mariposa[/color]: Oh, well, nobody's perfect. Let's see…
@@ -67,7 +70,6 @@ do portrait("res://characters/bobaNormal.png")
 	do portrait("res://characters/bobaHappy.png")
 	=> somethingg
 - Could I hear that again? => explanation
-=> END
 
 ~ take_box
 do portrait("res://characters/bobaHappy.png")
@@ -75,3 +77,6 @@ do portrait("res://characters/bobaHappy.png")
 set State.boxstatus = "has"
 => END
 
+~ ending
+[color=pink]Dr Mariposa[/color]: yep… that's all, for now…
+=> END

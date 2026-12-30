@@ -1,51 +1,45 @@
 extends Node
+signal inventory_updated(items: Array[String])
+"""
+@onready var S1: RichTextLabel = $Slot1/Slot1Text
+@onready var S2: RichTextLabel = $Slot2/Slot2Text
+@onready var S3: RichTextLabel = $Slot3/Slot3Text
+@onready var S4: RichTextLabel = $Slot4/Slot4Text
+@onready var S5: RichTextLabel = $Slot5/Slot5Text
+@onready var S6: RichTextLabel = $Slot6/Slot6Text
+@onready var S7: RichTextLabel = $Slot7/Slot7Text
 
-@onready var S1 = null
-@onready var S2 = null
-@onready var S3 = null
-@onready var S4 = null
-@onready var S5 = null
-@onready var S6 = null
-@onready var S7 = null
+var freeslots: Array[RichTextLabel] = []
+var occupiedslots: Array[RichTextLabel] = []
+"""
 
-var freeslots = []
-var occupiedslots = []
+const maxSlots : int = 7
+var items: Array[String] = []
 
 # Called when the node enters the scene tree for the first time.
-"""
 func _ready() -> void:
-	pass
-"""
+	items.resize(maxSlots)
+	items.fill("")
 
-func _ready():
-	InventoryHandler.freeslots.clear()
-	InventoryHandler.occupiedslots.clear()
-	
-	# current scene slot labels, trying sum rn
-	InventoryHandler.freeslots = [S1, S2, S3, S4, S5, S6, S7]
 
 func _add_item(item_name: String):
-	# trying sum more
-	freeslots = freeslots.filter(func(slot): return is_instance_valid(slot))
-	#
-	if freeslots.is_empty():
-		print("Inventory is full!")
-		return
-	var thechosenone = freeslots.pop_front()
-	thechosenone.text = item_name
-	occupiedslots.append(thechosenone)
+	var empty_index: int = items.find("")
+	if empty_index == -1:
+		print("full inv.")
+		return false
+	items[empty_index] = item_name
+	inventory_updated.emit(items)
+	return true
 	
-func _remove_item(slotnum):
-	if slotnum in occupiedslots:
-		occupiedslots.erase(slotnum)
-		slotnum.text = "[empty]"		
-		freeslots.append(slotnum)
+func _remove_item(slot_index: int):
+	if slot_index >= 0 and slot_index < maxSlots:
+		items[slot_index] = ""
+		inventory_updated.emit(items)
 
 func _remove_item_by_name(item_name: String) -> void:
-	for slot in occupiedslots:
-		if slot.text == item_name:
-			_remove_item(slot)
-			return
+	var index: int = items.find(item_name)
+	if index != -1:
+		_remove_item(index)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
