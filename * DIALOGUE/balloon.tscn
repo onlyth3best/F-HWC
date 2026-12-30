@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/nodes/dialogue_label/dialogue_label.tscn" id="2_a8ve6"]
 [ext_resource type="AudioStream" uid="uid://bt0xyxrycn68t" path="res://* FILES/Sound/mp3/bleep001.mp3" id="2_n8scj"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd" id="3_72ixx"]
+[ext_resource type="AudioStream" uid="uid://c2mlb01m73f8d" path="res://* FILES/Sound/mp3/bleep003.mp3" id="3_vltau"]
 [ext_resource type="FontFile" uid="uid://w8v71bd8gbeb" path="res://* FILES/Misc/pixelated-times-new-roman.otf/pixelated-times-new-roman.otf" id="4_2ffmf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_spyqn"]
@@ -138,6 +139,7 @@ layer = 100
 script = ExtResource("1_36de5")
 character_voices = Dictionary[String, AudioStream]({
 "???": ExtResource("2_2ffmf"),
+"Caemus": ExtResource("3_vltau"),
 "Dr Mariposa": ExtResource("2_2ffmf")
 })
 default_voice = ExtResource("2_n8scj")
