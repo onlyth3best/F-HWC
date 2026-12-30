@@ -24,3 +24,15 @@ go to itch.io, find my game [here](https://onlyth3best.itch.io/fragile-handle-wi
 <img width="1693" height="948" alt="Snímek obrazovky 2026-12-28 v 14 23 28" src="https://github.com/user-attachments/assets/a6f2eb54-715f-4494-b1f2-4e7325b638a5" />
 <img width="1710" height="1112" alt="Snímek obrazovky 2026-12-28 v 14 24 47" src="https://github.com/user-attachments/assets/04d7ff30-68e1-44d7-85f2-a59cda9133bf" />
 yippee thanks for reading
+
+
+### credits for assets…
+- red button: https://sketchfab.com/3d-models/red-button-e7685cccf7364682bc6a7883d0b8c503
+- boxes: https://sketchfab.com/3d-models/cardboard-boxes-23391a458189485dab73f32f6110c690
+- garage doors: https://sketchfab.com/3d-models/garage-door-01-fb7a0e3b6cf348f48831a80e49054609
+- other garage doors: https://sketchfab.com/3d-models/low-poly-psx-style-garage-doors-pack-6cd3bb88d27e44ac96f080e533d7015a
+- lamp: https://polyhaven.com/a/hanging_industrial_lamp
+
+- blip noises for talking: https://dmochas-assets.itch.io/dmochas-bleeps-pack
+
+- Nathan Hoad's Dialogue Manager asset was also used!
