@@ -72,14 +72,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020184994, -0.00020480156,
 [node name="tutorial" parent="Node3D" unique_id=963639456 instance=ExtResource("4_n84p2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3587618, 20)
 
-[node name="dw ds dwqqqq" parent="Node3D" unique_id=959479342 instance=ExtResource("5_n84p2")]
+[node name="bobaMarioposa" parent="Node3D" unique_id=959479342 instance=ExtResource("5_n84p2")]
 transform = Transform3D(0.13680807, 0, 0.37587705, 0, 0.39999998, 0, -0.37587705, 0, 0.13680807, -5.8, 1.4173172, 1.15)
 billboard = 2
 
-[node name="Actionable" parent="Node3D/dw ds dwqqqq" unique_id=1789794664 instance=ExtResource("6_cf7q6")]
+[node name="Actionable" parent="Node3D/bobaMarioposa" unique_id=1789794664 instance=ExtResource("6_cf7q6")]
 dialogue_resource = ExtResource("7_cf7q6")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/dw ds dwqqqq/Actionable" unique_id=1868905870]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/bobaMarioposa/Actionable" unique_id=1868905870]
 transform = Transform3D(6.35, 0, 0, 0, 6.35, 0, 0, 0, 6.35, 0, 0, 0)
 shape = SubResource("SphereShape3D_tyfq0")
 

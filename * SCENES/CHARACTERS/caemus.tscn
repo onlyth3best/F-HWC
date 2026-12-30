@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cgky4hnhlk3m5"]
+
+[ext_resource type="Texture2D" uid="uid://cl6v8lboni81l" path="res://* FILES/Art/logo-normal.png" id="1_nnfgw"]
+[ext_resource type="PackedScene" uid="uid://cwhaqhejdj4ms" path="res://* SCENES/actionable.tscn" id="3_nnfgw"]
+[ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="3_xyj2u"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_tyfq0"]
+radius = 3.5
+
+[node name="caemus" type="Sprite3D" unique_id=959479342]
+transform = Transform3D(0.13680807, 0, 0.37587705, 0, 0.39999998, 0, -0.37587705, 0, 0.13680807, 0, 0, 0)
+texture = ExtResource("1_nnfgw")
+
+[node name="name" type="Label3D" parent="." unique_id=86473050]
+transform = Transform3D(1, 0, 2.9802322e-08, 0, 0.99999994, 0, -2.9802322e-08, 0, 1, 0, 3.2020206, 0)
+billboard = 1
+modulate = Color(0.89075446, 0.712233, 0.5074399, 1)
+outline_modulate = Color(0.51468533, 0.34802315, 0.0630324, 1)
+text = "Caemus
+press ENTER to interact"
+font = ExtResource("3_xyj2u")
+font_size = 47
+outline_size = 1
+
+[node name="Actionable" parent="." unique_id=1789794664 instance=ExtResource("3_nnfgw")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Actionable" unique_id=1882717278]
+shape = SubResource("SphereShape3D_tyfq0")

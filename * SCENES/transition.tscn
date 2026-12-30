@@ -147,7 +147,7 @@ theme = SubResource("Theme_i5bne")
 theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 70
 theme_override_styles/normal = SubResource("StyleBoxFlat_1vgxi")
-text = "Garage Level"
+text = "The Warehouse"
 
 [node name="LevelOne3" type="Button" parent="." unique_id=1584706834]
 visible = false
