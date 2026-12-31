@@ -1,7 +1,7 @@
 extends Area3D
 
 @onready var prompt_label : Label3D = $InteractText
-@onready var GarageCollision: CollisionShape3D = $"../garage_door/RigidBody3D/CollisionShape3D"
+@onready var GarageCollision: CollisionShape3D = $"../garage_door/collision/CollisionShape3D"
 
 var flip = 1
 
@@ -31,16 +31,7 @@ func interact():
 
 
 """
-extends Area3D
-
-@onready var prompt_label : Label3D = $InteractText
-@onready var player : CharacterBody3D = $"../../Player"
-
-
-
-var testt: DialogueResource = load("res://* DIALOGUE/boba_testik.dialogue")
-
-func interact():
+for a theoretical (func interact) thing:
 	print("you picked up this box!!")
 	# inventory
 	InventoryHandler._add_item("A Mysterious Box")
@@ -53,11 +44,6 @@ func interact():
 		print("dialogue has ended")
 		# let em move again
 		$"../../Player".set_physics_process(true)
-		State.numBoxes += 1
-	queue_free() # TO DELETE
-
-
-
 """
 
 func show_prompt():

@@ -172,10 +172,10 @@ stream = SubResource("AudioStreamRandomizer_l24ko")
 [node name="garage_door" parent="garage_bit1" unique_id=695331563 instance=ExtResource("1_fidy1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.709651, 0.035214894, -5.6443043)
 
-[node name="RigidBody3D" type="RigidBody3D" parent="garage_bit1/garage_door" unique_id=1861960465]
+[node name="collision" type="StaticBody3D" parent="garage_bit1/garage_door" unique_id=730561185]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.949234, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit1/garage_door/RigidBody3D" unique_id=1861984261]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit1/garage_door/collision" unique_id=1861984261]
 shape = SubResource("BoxShape3D_evtce")
 
 [node name="environment" type="Node3D" parent="." unique_id=370496335]
@@ -260,7 +260,7 @@ transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08
 transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 9.297284, 0.077969134, -2.88519)
 
 [node name="caemus" parent="." unique_id=959479342 instance=ExtResource("9_3hfwe")]
-transform = Transform3D(0.13680807, 0, 0.37587705, 0, 0.39999998, 0, -0.37587705, 0, 0.13680807, 6.8636627, 0.53399986, 3.158053)
+transform = Transform3D(0.13680807, 0, 0.37587705, 0, 0.39999998, 0, -0.37587705, 0, 0.13680807, 8.560667, 0.53399986, 3.6979086)
 
 [node name="chief" parent="." unique_id=1254907671 instance=ExtResource("10_fof1w")]
 transform = Transform3D(0.068404034, 0, 0.18793853, 0, 0.2, 0, -0.18793853, 0, 0.068404034, 4.614238, 1.3867147, 4.039093)
