@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://jllqynda2sx4"]
+
+[ext_resource type="Texture2D" uid="uid://ur8auypcu8o6" path="res://* FILES/Art/MAINchiefNormal.png" id="1_x52jj"]
+[ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="2_stbos"]
+[ext_resource type="PackedScene" uid="uid://cwhaqhejdj4ms" path="res://* SCENES/actionable.tscn" id="3_pu4sy"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_tyfq0"]
+radius = 7.0
+
+[node name="chief" type="Sprite3D" unique_id=959479342]
+transform = Transform3D(0.068404034, 0, 0.18793853, 0, 0.2, 0, -0.18793853, 0, 0.068404034, 0, 0.88984513, 0)
+texture = ExtResource("1_x52jj")
+
+[node name="name" type="Label3D" parent="." unique_id=86473050]
+transform = Transform3D(1, 0, 5.9604645e-08, 0, 0.9999999, 0, -5.9604645e-08, 0, 1, 0, 5.7092724, 0)
+billboard = 1
+modulate = Color(0.27134994, 0.19634482, 0.6174802, 1)
+outline_modulate = Color(0.06894108, 0.16080254, 0.38106564, 1)
+text = "Chief
+press ENTER to interact"
+font = ExtResource("2_stbos")
+font_size = 47
+outline_size = 1
+
+[node name="Actionable" parent="." unique_id=1789794664 instance=ExtResource("3_pu4sy")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Actionable" unique_id=1882717278]
+shape = SubResource("SphereShape3D_tyfq0")

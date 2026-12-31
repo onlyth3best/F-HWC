@@ -11,9 +11,7 @@ extends VBoxContainer
 ]
 
 func _ready() -> void:
-	# Listen for changes from the global InventoryHandler
 	InventoryHandler.inventory_updated.connect(_update_ui)
-	# Sync UI immediately when the scene loads
 	_update_ui(InventoryHandler.items)
 
 func _update_ui(current_items: Array[String]) -> void:
