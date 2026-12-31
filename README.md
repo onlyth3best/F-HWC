@@ -38,8 +38,8 @@ yippee thanks for reading
 - garage doors: https://sketchfab.com/3d-models/garage-door-01-fb7a0e3b6cf348f48831a80e49054609
 - other garage doors: https://sketchfab.com/3d-models/low-poly-psx-style-garage-doors-pack-6cd3bb88d27e44ac96f080e533d7015a
 - lamp: https://polyhaven.com/a/hanging_industrial_lamp
+- Nathan Hoad's Dialogue Manager asset was also used!
 
 - blip noises for talking: https://dmochas-assets.itch.io/dmochas-bleeps-pack
-
-- Nathan Hoad's Dialogue Manager asset was also used!
+- https://freesound.org/people/bokal/sounds/414820/
 - will insert freesound links here for a couple sound effects in a mo
