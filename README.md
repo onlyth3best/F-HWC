@@ -19,10 +19,13 @@ Originally, I just made this project for fun, since I had made a 3D Godot game p
 ### how to run it!
 go to itch.io, find my game [here](https://onlyth3best.itch.io/fragile-handle-with-scare).
 
-### some screenshots…
+### some screenshots… & art…
 (will edit once the game looks less prototype-y)
 <img width="1693" height="948" alt="Snímek obrazovky 2026-12-28 v 14 23 28" src="https://github.com/user-attachments/assets/a6f2eb54-715f-4494-b1f2-4e7325b638a5" />
 <img width="1710" height="1112" alt="Snímek obrazovky 2026-12-30 v 12 11 33" src="https://github.com/user-attachments/assets/c030dc10-25a3-4a19-9139-73c9e24d0899" />
+<img width="115" height="160" alt="tennisBall" src="https://github.com/user-attachments/assets/d880ab86-94a9-40b5-bf69-e293cb6c250f" /><img width="115" height="160" alt="slingshot" src="https://github.com/user-attachments/assets/4dab8385-50ea-4f26-bea9-fdfa2ae0ed28" />
+
+
 yippee thanks for reading
 
 
@@ -36,3 +39,4 @@ yippee thanks for reading
 - blip noises for talking: https://dmochas-assets.itch.io/dmochas-bleeps-pack
 
 - Nathan Hoad's Dialogue Manager asset was also used!
+- will insert freesound links here for a couple sound effects in a mo
