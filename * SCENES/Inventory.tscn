@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bkhwgs4e3kc7n"]
 
+[ext_resource type="Script" uid="uid://bvooku7dq3iyu" path="res://* SCENES/inventory.gd" id="1_1p0dn"]
 [ext_resource type="Script" uid="uid://c3r701p2g1fvv" path="res://* SCRIPTS/inventoryControl.gd" id="1_e2wdq"]
 [ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="1_hb0tv"]
 [ext_resource type="FontFile" uid="uid://bv2rlfe1s3opa" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437.ttf" id="2_6nbai"]
@@ -32,6 +33,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+script = ExtResource("1_1p0dn")
 
 [node name="Panel" type="Panel" parent="." unique_id=207823995]
 custom_minimum_size = Vector2(135, 264)

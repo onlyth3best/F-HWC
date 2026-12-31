@@ -12,7 +12,7 @@ func _process(_delta: float) -> void:
 		get_tree().quit()
 	if Input.is_action_just_pressed("ui_accept"):
 		get_tree().change_scene_to_file("res://* SCENES/main.tscn")
-	if State.numBoxes >= 4 and State.nowHasTalked:
+	if State.numBoxes >= 4 and State.nowHasTalked == "true":
 		$Garage.visible = true
 
 # - - - - - - - #

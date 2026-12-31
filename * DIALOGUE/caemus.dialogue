@@ -1,15 +1,15 @@
 ~ start
 if State.seenCaemus == "false" and State.caemusAndChief == "false":
 	set State.seenCaemus = "true"
-	You: You notice that the person's nametag reads "Caemus". This must be the person Dr Mariposa talked abou!
+	You: You notice that the person's nametag reads "Caemus". This must be the person Dr Mariposa talked about!
 	- Are you the floor manager of this warehouse
 	do portrait("res://characters/caemusNormal.png")
 	[color=orange]Caemus[/color]: Yes!
 	do portrait("res://characters/caemusWorried.png")
 	[color=orange]Caemus[/color]: Are you the new human recruit?
 	- Am I the only human around here??
-		set State.coolWithIt -=1
-		set State.caemusPoint -=1
+		set State.coolWithIt = State.coolWithIt - 1
+		set State.caemusPoint = State.coolWithIt - 1
 		do portrait("res://characters/caemusNormal.png")
 		[color=orange]Caemus[/color]: Well, you can hardly expect everyone here to be a single species, can you?
 		do portrait("res://characters/caemusAwkward.png")
@@ -31,7 +31,7 @@ if State.seenCaemus == "false" and State.caemusAndChief == "false":
 	[color=orange]Caemus[/color]: See the entity patrolling the corridor? He's the Chief… and he's angry at me because of one tiiiiiny thing I did–
 	- What [i]did[/i] you do…?
 		do portrait("res://characters/caemusHappy.png")
-		[color=orange]Caemus[/color]: Ehh… just a lil'… exposion
+		[color=orange]Caemus[/color]: Ehh… just a lil'… explosion
 		- WHAT?
 		do portrait("res://characters/caemusAwkward.png")
 		[color=orange]Caemus[/color]: Ahahahaha let'smoveonplease…
