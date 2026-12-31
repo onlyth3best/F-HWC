@@ -1,0 +1,22 @@
+~ start
+if State.seenCaemus == "false":
+	You: You notice that the person's nametag reads "Caemus". This must be the person Dr Mariposa talked abou!
+	- Are you the floor manager of this warehouse
+	do portrait("res://characters/caemusNormal.png")
+	[color=orange]Caemus[/color]: Yes!
+	do portrait("res://characters/caemusWorried.png")
+	[color=orange]Caemus[/color]: Are you the new human recruit?
+	- Am I the only human around here??
+		set State.coolWithIt -=1
+		set State.caemusPoint -=1
+		[color=orange]Caemus[/color]: Well, you can hardly expect everyone here to be a single species, can you?
+		[color=orange]Caemus[/color]: After all, humans delegate all their work onto others, so it fits that most of my collegues are…
+		[color=orange]Caemus[/color]: Hmph… anyways…
+	- Yep, I started work just today!
+		set State.coolWithIt +=1
+		set State.caemusPoints +=1
+		[color=orange]Caemus[/color]: Yes, I see, I see!
+		[color=orange]Caemus[/color]: How fun, a new workmate.
+	[color=orange]Caemus[/color]: Seeing as you're new here, why don't we spend some time together?
+	[color=orange]Caemus[/color]: Perhaps you could help me with something?
+=> END

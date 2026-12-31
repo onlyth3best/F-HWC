@@ -254,7 +254,7 @@ shape = SubResource("BoxShape3D_fidy1")
 mesh = SubResource("BoxMesh_rhvrg")
 
 [node name="Player" parent="." unique_id=1827641993 instance=ExtResource("4_pe7vv")]
-transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08, 7.2025394, 1.1160247, -3.0580976)
+transform = Transform3D(-0.5934855, 0, 0.37118047, 0, 0.7, 0, -0.37118047, 0, -0.5934855, 9.564781, 1.1160247, -1.6635118)
 
 [node name="travelthing" parent="." unique_id=268673421 instance=ExtResource("8_3hfwe")]
 transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 9.297284, 0.077969134, -2.88519)

@@ -1,4 +1,11 @@
 extends Node
+# player personalities
+var coolWithIt : int = 0
+# relationship stats
+var bobaPoints : int = 0
+var caemusPoints : int = 0
+var cheifPoints : int = 0
+
 
 #
 var numBoxes : int = 0
@@ -9,6 +16,7 @@ var SpeakingDone : String = "false"
 var SeenMonster : String = ""
 var boxstatus : String = "none"
 var playererr : CharacterBody3D = null
+var seenCaemus : String = "false"
 
 var portal : Node3D = null
 

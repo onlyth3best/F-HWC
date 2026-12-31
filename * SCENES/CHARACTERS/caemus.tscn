@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cl6v8lboni81l" path="res://* FILES/Art/logo-normal.png" id="1_nnfgw"]
 [ext_resource type="PackedScene" uid="uid://cwhaqhejdj4ms" path="res://* SCENES/actionable.tscn" id="3_nnfgw"]
 [ext_resource type="FontFile" uid="uid://74wibw1jn5op" path="res://* FILES/Misc/perfect_dos_vga_437/Perfect DOS VGA 437 Win.ttf" id="3_xyj2u"]
+[ext_resource type="Resource" uid="uid://bsbutun4skeam" path="res://* DIALOGUE/caemus.dialogue" id="4_y57l1"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_tyfq0"]
 radius = 3.5
@@ -24,6 +25,7 @@ font_size = 47
 outline_size = 1
 
 [node name="Actionable" parent="." unique_id=1789794664 instance=ExtResource("3_nnfgw")]
+dialogue_resource = ExtResource("4_y57l1")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Actionable" unique_id=1882717278]
 shape = SubResource("SphereShape3D_tyfq0")

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bsbutun4skeam"
+path="res://.godot/imported/caemus.dialogue-97b7eb0a1da561a4ab5f378d2ce9d573.tres"
+
+[deps]
+
+source_file="res://* DIALOGUE/caemus.dialogue"
+dest_files=["res://.godot/imported/caemus.dialogue-97b7eb0a1da561a4ab5f378d2ce9d573.tres"]
+
+[params]
+
+defaults=true
