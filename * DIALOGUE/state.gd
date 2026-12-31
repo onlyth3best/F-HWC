@@ -17,6 +17,7 @@ var SeenMonster : String = ""
 var boxstatus : String = "none"
 var playererr : CharacterBody3D = null
 var seenCaemus : String = "false"
+var nowHasTalked : String = "false"
 
 var portal : Node3D = null
 

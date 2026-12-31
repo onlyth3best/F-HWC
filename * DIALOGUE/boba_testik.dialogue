@@ -78,10 +78,17 @@ set State.boxstatus = "has"
 => END
 
 ~ ending
-[color=pink]Dr Mariposa[/color]: after you come back from the worplace, come back; I have something to ask of you!
+if State.numBoxes <3 and State.nowHasTalked == "false":
+	[color=pink]Dr Mariposa[/color]: after you collect all boxes from the worplace, come back; I have something to ask of you!
 => END
 
 
-
+if State.numBoxes >= 4 and State.nowHasTalked == "false":
+	do portrait("res://characters/bobaHappy.png")
+	[color=pink]Dr Mariposa[/color]: Alrighty… seems like that was fine for you.
+	do portrait("res://characters/bobaDevious.png")
+	[color=pink]Dr Mariposa[/color]: Now, go and fetch something for me from the Garages™…
+	set State.nowHasTalked == "true":
+	
 
 # - - - - - - - # - - - - - - - #
