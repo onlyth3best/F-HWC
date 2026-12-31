@@ -1,5 +1,6 @@
 ~ start
-if State.seenCaemus == "false":
+if State.seenCaemus == "false" and State.caemusAndChief == "false":
+	set State.seenCaemus = "true"
 	You: You notice that the person's nametag reads "Caemus". This must be the person Dr Mariposa talked abou!
 	- Are you the floor manager of this warehouse
 	do portrait("res://characters/caemusNormal.png")
@@ -9,14 +10,47 @@ if State.seenCaemus == "false":
 	- Am I the only human around here??
 		set State.coolWithIt -=1
 		set State.caemusPoint -=1
+		do portrait("res://characters/caemusNormal.png")
 		[color=orange]Caemus[/color]: Well, you can hardly expect everyone here to be a single species, can you?
+		do portrait("res://characters/caemusAwkward.png")
 		[color=orange]Caemus[/color]: After all, humans delegate all their work onto others, so it fits that most of my collegues are…
 		[color=orange]Caemus[/color]: Hmph… anyways…
 	- Yep, I started work just today!
+		do portrait("res://characters/caemusHappy.png")
 		set State.coolWithIt +=1
 		set State.caemusPoints +=1
 		[color=orange]Caemus[/color]: Yes, I see, I see!
 		[color=orange]Caemus[/color]: How fun, a new workmate.
+	do portrait("res://characters/caemusNormal.png")
 	[color=orange]Caemus[/color]: Seeing as you're new here, why don't we spend some time together?
 	[color=orange]Caemus[/color]: Perhaps you could help me with something?
+	- Wouldn't that mean that [i]I'm[/i] doing most of the 'hanging out'?
+	do portrait("res://characters/caemusHappy.png")
+	[color=orange]Caemus[/color]: Aww, you're cute… just humour me for a second!
+	do portrait("res://characters/caemusNormal.png")
+	[color=orange]Caemus[/color]: See the entity patrolling the corridor? He's the Chief… and he's angry at me because of one tiiiiiny thing I did–
+	- What [i]did[/i] you do…?
+		do portrait("res://characters/caemusHappy.png")
+		[color=orange]Caemus[/color]: Ehh… just a lil'… exposion
+		- WHAT?
+		do portrait("res://characters/caemusAwkward.png")
+		[color=orange]Caemus[/color]: Ahahahaha let'smoveonplease…
+	- (stay silent)
+	[color=orange]Caemus[/color]: –and I kindd of forgot my paperwork in the furthermost garage…
+	do portrait("res://characters/caemusWorried.png")
+	[color=orange]Caemus[/color]: Do you think you could help with that?
+	- Yes!
+	- Yes! (you really thought you could say no to an NPC, did you?)
+	do portrait("res://characters/caemusHappy.png")
+	[color=orange]Caemus[/color]: Great! He doesn't really let humans into the garages, so I'll distract him.
+	do portrait("res://characters/caemusNormal.png")
+	[color=orange]Caemus[/color]: Let me know when you're ready, player.
+=> END
+
+~ caemusGoingToDistract
+if State.seenCaemus == "true" and State.caemusAndChief == "false":
+	do portrait("res://characters/caemusWorried.png")
+	[color=orange]Caemus[/color]: I'm just gonna distract him…
+	do portrait("res://charracters/caemusAwkward.png")
+	set State.caemusAndChief = "true"
 => END

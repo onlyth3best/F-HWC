@@ -34,3 +34,4 @@ func portrait(path: String) -> void:
 
 # for the garage level
 var chiefSeesYa : String = "true"
+var caemusAndChief : String = "false"

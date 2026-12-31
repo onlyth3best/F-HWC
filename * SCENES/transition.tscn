@@ -131,6 +131,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_1vgxi")
 text = "The Workplace"
 
 [node name="Garage" type="Button" parent="." unique_id=1745175768]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
