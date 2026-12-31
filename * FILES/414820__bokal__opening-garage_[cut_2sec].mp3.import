@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ct5ddmmlwsh07"
+path="res://.godot/imported/414820__bokal__opening-garage_[cut_2sec].mp3-4f5995234af2a181f85d437a4863c1d1.mp3str"
+
+[deps]
+
+source_file="res://* FILES/414820__bokal__opening-garage_[cut_2sec].mp3"
+dest_files=["res://.godot/imported/414820__bokal__opening-garage_[cut_2sec].mp3-4f5995234af2a181f85d437a4863c1d1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

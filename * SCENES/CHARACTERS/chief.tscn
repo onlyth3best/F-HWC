@@ -8,7 +8,8 @@
 radius = 7.0
 
 [node name="chief" type="Sprite3D" unique_id=959479342]
-transform = Transform3D(0.068404034, 0, 0.18793853, 0, 0.2, 0, -0.18793853, 0, 0.068404034, 0, 0.88984513, 0)
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
+billboard = 2
 texture = ExtResource("1_x52jj")
 
 [node name="name" type="Label3D" parent="." unique_id=86473050]
