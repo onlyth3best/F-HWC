@@ -1,6 +1,8 @@
 extends Area3D
 
 @onready var prompt_label : Label3D = $InteractText
+@onready var GarageCollision: CollisionShape3D = $"../garage_door/RigidBody3D/CollisionShape3D"
+
 var flip = 1
 
 # Called when the node enters the scene tree for the first time.
@@ -17,9 +19,16 @@ func interact():
 	if flip == 1:
 		$"../garage_door/AnimationPlayer".play("Door_001|Open")
 		flip = 0
-	else:
+		$levermode2.visible = true
+		$levermode1.visible = false
+		GarageCollision.disabled = true
+	elif flip == 0:
 		$"../garage_door/AnimationPlayer".play("Door_001|Close")
 		flip = 1
+		$levermode2.visible = false
+		$levermode1.visible = true
+		GarageCollision.disabled = false
+
 
 """
 extends Area3D

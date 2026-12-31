@@ -59,6 +59,9 @@ random_pitch = 1.122462
 streams_count = 1
 stream_0/stream = ExtResource("5_jhhww")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_evtce"]
+size = Vector3(1.75, 1.3, 0.1)
+
 [sub_resource type="BoxMesh" id="BoxMesh_jrb86"]
 size = Vector3(20, 7, 0.5)
 
@@ -125,30 +128,30 @@ shape = SubResource("BoxShape3D_gow5w")
 material_override = SubResource("StandardMaterial3D_pe7vv")
 mesh = SubResource("BoxMesh_pe7vv")
 
-[node name="levermode1" type="StaticBody3D" parent="garage_bit1" unique_id=91817963]
-transform = Transform3D(1, 8.881784e-16, -3.5527137e-15, -3.2619751e-15, -0.49941835, -0.8663611, -1.9153145e-15, 0.8663611, -0.49941835, -9.578729, 0.72787976, -5.5064063)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit1/levermode1" unique_id=1760602819]
-shape = SubResource("BoxShape3D_djdax")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit1/levermode1" unique_id=693859678]
-material_override = SubResource("StandardMaterial3D_pe7vv")
-mesh = SubResource("BoxMesh_m8oe8")
-
-[node name="levermode2" type="StaticBody3D" parent="garage_bit1" unique_id=8687242]
-transform = Transform3D(1, 1.4361707e-07, 6.696974e-08, 6.696973e-08, -0.76604456, 0.64278764, 1.4361706e-07, -0.64278764, -0.76604456, -9.578729, 0.8408658, -5.505701)
-visible = false
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit1/levermode2" unique_id=1139172705]
-shape = SubResource("BoxShape3D_djdax")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit1/levermode2" unique_id=1391781216]
-material_override = SubResource("StandardMaterial3D_pe7vv")
-mesh = SubResource("BoxMesh_m8oe8")
-
 [node name="leverStuff" type="Area3D" parent="garage_bit1" unique_id=2104444151]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.740528, 0.76993906, -5.8530755)
 script = ExtResource("2_gow5w")
+
+[node name="levermode1" type="StaticBody3D" parent="garage_bit1/leverStuff" unique_id=91817963]
+transform = Transform3D(1, 8.881784e-16, -3.5527137e-15, -3.2619751e-15, -0.49941835, -0.8663611, -1.9153145e-15, 0.8663611, -0.49941835, 0.16179895, -0.042059362, 0.34666908)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit1/leverStuff/levermode1" unique_id=1760602819]
+shape = SubResource("BoxShape3D_djdax")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit1/leverStuff/levermode1" unique_id=693859678]
+material_override = SubResource("StandardMaterial3D_pe7vv")
+mesh = SubResource("BoxMesh_m8oe8")
+
+[node name="levermode2" type="StaticBody3D" parent="garage_bit1/leverStuff" unique_id=8687242]
+transform = Transform3D(1, 1.4361707e-07, 6.696974e-08, 6.696973e-08, -0.76604456, 0.64278764, 1.4361706e-07, -0.64278764, -0.76604456, 0.16179895, 0.070926666, 0.3473742)
+visible = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit1/leverStuff/levermode2" unique_id=1139172705]
+shape = SubResource("BoxShape3D_djdax")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="garage_bit1/leverStuff/levermode2" unique_id=1391781216]
+material_override = SubResource("StandardMaterial3D_pe7vv")
+mesh = SubResource("BoxMesh_m8oe8")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit1/leverStuff" unique_id=1364042891]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10799885, 0, 0.106658936)
@@ -168,6 +171,12 @@ stream = SubResource("AudioStreamRandomizer_l24ko")
 
 [node name="garage_door" parent="garage_bit1" unique_id=695331563 instance=ExtResource("1_fidy1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.709651, 0.035214894, -5.6443043)
+
+[node name="RigidBody3D" type="RigidBody3D" parent="garage_bit1/garage_door" unique_id=1861960465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.949234, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="garage_bit1/garage_door/RigidBody3D" unique_id=1861984261]
+shape = SubResource("BoxShape3D_evtce")
 
 [node name="environment" type="Node3D" parent="." unique_id=370496335]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.41467, 0, 3.0281286)
@@ -218,7 +227,7 @@ offset_right = 9.0
 offset_bottom = 42.0
 
 [node name="wallMain" type="StaticBody3D" parent="." unique_id=1742065915]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.662903)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3373165, 0, -4.5394354)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="wallMain" unique_id=980140428]
 mesh = SubResource("BoxMesh_jrb86")
@@ -251,7 +260,7 @@ transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08
 transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 9.297284, 0.077969134, -2.88519)
 
 [node name="caemus" parent="." unique_id=959479342 instance=ExtResource("9_3hfwe")]
-transform = Transform3D(0.13680807, 0, 0.37587705, 0, 0.39999998, 0, -0.37587705, 0, 0.13680807, -9.653551, 0.53399986, -2.7641654)
+transform = Transform3D(0.13680807, 0, 0.37587705, 0, 0.39999998, 0, -0.37587705, 0, 0.13680807, 6.8636627, 0.53399986, 3.158053)
 
 [node name="chief" parent="." unique_id=1254907671 instance=ExtResource("10_fof1w")]
 transform = Transform3D(0.068404034, 0, 0.18793853, 0, 0.2, 0, -0.18793853, 0, 0.068404034, 4.614238, 1.3867147, 4.039093)
