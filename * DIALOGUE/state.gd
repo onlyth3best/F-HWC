@@ -16,7 +16,6 @@ var SpeakingDone : String = "false"
 var SeenMonster : String = ""
 var boxstatus : String = "none"
 var playererr : CharacterBody3D = null
-var seenCaemus : String = "false"
 var nowHasTalked : String = "false"
 
 var portal : Node3D = null
@@ -36,3 +35,4 @@ func portrait(path: String) -> void:
 # for the garage level
 var chiefSeesYa : String = "true"
 var caemusAndChief : String = "false"
+var seenCaemus : String = "false"

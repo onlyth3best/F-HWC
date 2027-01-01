@@ -68,6 +68,43 @@ size = Vector3(20, 7, 0.5)
 [sub_resource type="BoxShape3D" id="BoxShape3D_tyfq0"]
 size = Vector3(20, 7, 0.5)
 
+[sub_resource type="Animation" id="Animation_jhhww"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(8.560667, 0.53399986, 3.6979086)]
+}
+
+[sub_resource type="Animation" id="Animation_xscu8"]
+resource_name = "talking"
+length = 4.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mvjdi"]
+_data = {
+&"RESET": SubResource("Animation_jhhww"),
+&"talking": SubResource("Animation_xscu8")
+}
+
 [node name="garageLevel" type="Node3D" unique_id=612191454]
 script = ExtResource("1_m8oe8")
 
@@ -261,6 +298,9 @@ transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 9.297284, 0.077969134, 
 
 [node name="caemus" parent="." unique_id=959479342 instance=ExtResource("9_3hfwe")]
 transform = Transform3D(0.13680807, 0, 0.37587705, 0, 0.39999998, 0, -0.37587705, 0, 0.13680807, 8.560667, 0.53399986, 3.6979086)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="caemus" unique_id=1611442730]
+libraries/ = SubResource("AnimationLibrary_mvjdi")
 
 [node name="chief" parent="." unique_id=1254907671 instance=ExtResource("10_fof1w")]
 transform = Transform3D(0.068404034, 0, 0.18793853, 0, 0.2, 0, -0.18793853, 0, 0.068404034, 4.614238, 1.3867147, 4.039093)
